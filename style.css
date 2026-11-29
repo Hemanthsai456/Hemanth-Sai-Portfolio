@@ -2449,3 +2449,25 @@ section.show {
     font-size: 2rem;
   }
 }
+
+/* ─── Reserve icon space before Lucide swaps <i> for <svg> (prevents hero layout shift) ─── */
+i[data-lucide] { display: block; flex: none; }
+.nav-resume i[data-lucide] { width: 14px; height: 14px; }
+.chip i[data-lucide] { width: 13px; height: 13px; }
+.btn i[data-lucide] { width: 15px; height: 15px; }
+.tech-item i[data-lucide] { width: 16px; height: 16px; }
+.skill-icon-container i[data-lucide],
+.project-icon-box i[data-lucide],
+.contact-info-grid p i[data-lucide] { width: 18px; height: 18px; }
+.btn-icon i[data-lucide],
+.btn-text i[data-lucide] { width: 14px; height: 14px; }
+.view-all-projects-btn i[data-lucide] { width: 16px; height: 16px; }
+
+/* ─── Inline SVG icons (replace Font Awesome); size follows font-size like the old glyphs ─── */
+.ico { display: inline-block; width: 1em; height: 1em; fill: currentColor; vertical-align: -0.125em; flex: none; }
+.socials a svg.ico,
+.footer-links a svg.ico,
+.contact-info-grid p svg.ico { width: 1em; height: 1em; }
+.contact-info-grid p svg.ico { color: inherit; }
+.ico-spin { animation: ico-spin 2s linear infinite; }
+@keyframes ico-spin { to { transform: rotate(360deg); } }

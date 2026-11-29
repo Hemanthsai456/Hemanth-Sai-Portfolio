@@ -37,10 +37,14 @@
         .replace(/<[^>]+>/g, '')
         .trim();
 
+      // 560px-wide variant (name-560w.webp) lets desktop load a smaller file; the original 800px file is the fallback
+      const imageSrcset = /\.webp$/i.test(project.imageUrl || '')
+        ? ` srcset="${encodeURI(project.imageUrl.replace(/\.webp$/i, '-560w.webp'))} 560w, ${encodeURI(project.imageUrl)} 800w"`
+        : '';
       const hasImage = project.imageStatus === "uploaded" && project.showImage === true && Boolean(project.imageUrl);
       const imageHtml = hasImage
         ? `\n            <div class="project-image-box">
-              <img src="${project.imageUrl}" alt="${plainTitle} preview" class="project-img" width="800" height="450" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
+              <img src="${project.imageUrl}"${imageSrcset} sizes="(min-width: 1100px) 543px, 100vw" alt="${plainTitle} preview" class="project-img" width="800" height="450" loading="lazy" decoding="async" onerror="this.parentElement.style.display='none'" />
             </div>`
         : "";
 
@@ -413,7 +417,7 @@ if (contactForm) {
     // Show sending state
     formSubmitBtn.disabled = true;
     const originalBtnText = formSubmitBtn.innerHTML;
-    formSubmitBtn.innerHTML = `<span>Sending...</span> <i class="fa-solid fa-spinner fa-spin"></i>`;
+    formSubmitBtn.innerHTML = `<span>Sending...</span> <svg class="ico ico-spin" aria-hidden="true"><use href="#ico-spinner"/></svg>`;
     showStatus("Sending your message...", "info");
 
     const formData = new FormData(contactForm);
