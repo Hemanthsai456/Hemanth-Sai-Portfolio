@@ -278,10 +278,11 @@ bars.forEach(bar => {
 })();
 
 // ================= PARTICLES (Space Theme) =================
+const isPhone = window.matchMedia("(max-width: 768px)").matches;
 const startParticles = () => tsParticles.load("particles", {
-  fpsLimit: 60,
+  fpsLimit: isPhone ? 30 : 60,
   particles: {
-    number: { value: 120, density: { enable: true, area: 1000 } },
+    number: { value: isPhone ? 45 : 120, density: { enable: !isPhone, area: 1000 } },
     size: { value: { min: 0.5, max: 1.8 } },
     color: { value: ["#00f2fe", "#005fff", "#9e7aff", "#00d2ff"] },
     opacity: {
@@ -324,7 +325,7 @@ const startParticles = () => tsParticles.load("particles", {
       }
     }
   },
-  detectRetina: true
+  detectRetina: !isPhone
 });
 
 // Start particles once the browser is idle; skip for reduced-motion users
