@@ -2471,3 +2471,20 @@ i[data-lucide] { display: block; flex: none; }
 .contact-info-grid p svg.ico { color: inherit; }
 .ico-spin { animation: ico-spin 2s linear infinite; }
 @keyframes ico-spin { to { transform: rotate(360deg); } }
+
+/* ─── Responsive fixes ─── */
+/* The decorative hero glow (900px wide) must not widen the page on phones and tablets;
+   without this, mobile browsers lay the page out wider than the screen. */
+html { overflow-x: clip; }
+
+/* Single-column layout (≤1024px): centre the hero and section headings */
+@media (max-width: 1024px) {
+  .hero-left { text-align: center; max-width: 680px; margin-inline: auto; }
+  .status-badge { margin-inline: auto; text-align: left; }
+  .hero-chips { justify-content: center; }
+  .buttons { justify-content: center; }
+  .socials { justify-content: center; }
+  .eyebrow,
+  section h2,
+  .section-description { text-align: center; }
+}
