@@ -90,16 +90,19 @@ Each featured project links to its dedicated repository or deployed application 
 
 ## Built With
 
-`HTML5` `CSS3` `JavaScript` `tsParticles` `Lucide` `Font Awesome`
+`HTML5` `CSS3` `JavaScript` `tsParticles` `Lucide` `Inline SVG Sprites`
 
 The portfolio is a responsive single-page website built without a frontend framework, with custom styling and interactions including:
 
 - Responsive desktop, tablet, and mobile layouts
 - Smooth section navigation and active navigation tracking
 - Scroll-based reveal animations
+- Interactive experience timeline with active scroll/hover path illumination
 - Interactive project and skill cards
-- Dynamic typing and ambient particle effects
+- Dynamic typing and ambient particle effects optimized for mobile devices
+- Responsive multi-variant WebP image loading (`560w`/`800w`) with zero-CLS sizing
 - Accessible navigation and focus states
+- Pre-rendered static HTML builds with automated validation suite
 - Open Graph, structured metadata, sitemap, and search-engine metadata
 
 Deployed on **Vercel**.

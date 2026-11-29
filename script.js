@@ -28,7 +28,9 @@
       // Build link elements
       const linkEls = fd.links.map(link => {
         const isSvgIcon = link.icon === "github" || link.icon === "external-link" || link.icon === "arrow-up-right";
-        const iconHtml = `<i data-lucide="${link.icon}"></i>`;
+        const iconHtml = link.icon === "github"
+          ? '<svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg>'
+          : `<i data-lucide="${link.icon}"></i>`;
         return `<a href="${link.href}" target="_blank" class="${link.cls}" aria-label="${link.ariaLabel}">${iconHtml} ${link.label}</a>`;
       }).join("\n            ");
 

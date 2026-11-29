@@ -53,7 +53,10 @@ function buildFeaturedCardsHtml(projects) {
       .join('\n            ');
 
     const linkEls = fd.links.map(link => {
-      const iconHtml = `<i data-lucide="${link.icon}"></i>`;
+      // Lucide has no GitHub brand icon, so use the inline SVG from the page's icon sprite
+      const iconHtml = link.icon === 'github'
+        ? '<svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg>'
+        : `<i data-lucide="${link.icon}"></i>`;
       return `<a href="${link.href}" target="_blank" class="${link.cls}" aria-label="${link.ariaLabel}">${iconHtml} ${link.label}</a>`;
     }).join('\n            ');
 
@@ -117,7 +120,7 @@ function buildArchiveCardsHtml(projects) {
     const plainTitle = project.title.replace(/&amp;/g, '&').replace(/<[^>]+>/g, '');
     if (project.github) {
       links.push(`<a href="${project.github}" target="_blank" class="btn-icon" id="github-${project.id}" aria-label="GitHub repository for ${plainTitle}">
-                  <i data-lucide="github"></i> GitHub
+                  <svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg> GitHub
                 </a>`);
     }
     if (project.live) {

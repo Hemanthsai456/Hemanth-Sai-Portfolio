@@ -121,7 +121,9 @@
 
   <link rel="stylesheet" href="style.css" />
   <link rel="stylesheet" href="scroll-progress/goku.css" media="print" onload="this.media='all'">
-  <noscript><link rel="stylesheet" href="scroll-progress/goku.css"></noscript>
+  <noscript>
+    <link rel="stylesheet" href="scroll-progress/goku.css">
+  </noscript>
 
   <!-- Fonts: Space Grotesk (display), Inter (body), IBM Plex Mono (data/labels) -->
   <!-- dns-prefetch hints reduce connection time for 3rd-party font CDNs -->
@@ -139,7 +141,20 @@
 </head>
 
 <body>
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="ico-github" viewBox="0 0 496 512"><path d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z"/></symbol><symbol id="ico-linkedin" viewBox="0 0 448 512"><path d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z"/></symbol><symbol id="ico-envelope" viewBox="0 0 512 512"><path d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z"/></symbol></svg>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+    <symbol id="ico-github" viewBox="0 0 496 512">
+      <path
+        d="M165.9 397.4c0 2-2.3 3.6-5.2 3.6-3.3.3-5.6-1.3-5.6-3.6 0-2 2.3-3.6 5.2-3.6 3-.3 5.6 1.3 5.6 3.6zm-31.1-4.5c-.7 2 1.3 4.3 4.3 4.9 2.6 1 5.6 0 6.2-2s-1.3-4.3-4.3-5.2c-2.6-.7-5.5.3-6.2 2.3zm44.2-1.7c-2.9.7-4.9 2.6-4.6 4.9.3 2 2.9 3.3 5.9 2.6 2.9-.7 4.9-2.6 4.6-4.6-.3-1.9-3-3.2-5.9-2.9zM244.8 8C106.1 8 0 113.3 0 252c0 110.9 69.8 205.8 169.5 239.2 12.8 2.3 17.3-5.6 17.3-12.1 0-6.2-.3-40.4-.3-61.4 0 0-70 15-84.7-29.8 0 0-11.4-29.1-27.8-36.6 0 0-22.9-15.7 1.6-15.4 0 0 24.9 2 38.6 25.8 21.9 38.6 58.6 27.5 72.9 20.9 2.3-16 8.8-27.1 16-33.7-55.9-6.2-112.3-14.3-112.3-110.5 0-27.5 7.6-41.3 23.6-58.9-2.6-6.5-11.1-33.3 2.6-67.9 20.9-6.5 69 27 69 27 20-5.6 41.5-8.5 62.8-8.5s42.8 2.9 62.8 8.5c0 0 48.1-33.6 69-27 13.7 34.7 5.2 61.4 2.6 67.9 16 17.7 25.8 31.5 25.8 58.9 0 96.5-58.9 104.2-114.8 110.5 9.2 7.9 17 22.9 17 46.4 0 33.7-.3 75.4-.3 83.6 0 6.5 4.6 14.4 17.3 12.1C428.2 457.8 496 362.9 496 252 496 113.3 383.5 8 244.8 8zM97.2 352.9c-1.3 1-1 3.3.7 5.2 1.6 1.6 3.9 2.3 5.2 1 1.3-1 1-3.3-.7-5.2-1.6-1.6-3.9-2.3-5.2-1zm-10.8-8.1c-.7 1.3.3 2.9 2.3 3.9 1.6 1 3.6.7 4.3-.7.7-1.3-.3-2.9-2.3-3.9-2-.6-3.6-.3-4.3.7zm32.4 35.6c-1.6 1.3-1 4.3 1.3 6.2 2.3 2.3 5.2 2.6 6.5 1 1.3-1.3.7-4.3-1.3-6.2-2.2-2.3-5.2-2.6-6.5-1zm-11.4-14.7c-1.6 1-1.6 3.6 0 5.9 1.6 2.3 4.3 3.3 5.6 2.3 1.6-1.3 1.6-3.9 0-6.2-1.4-2.3-4-3.3-5.6-2z" />
+    </symbol>
+    <symbol id="ico-linkedin" viewBox="0 0 448 512">
+      <path
+        d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z" />
+    </symbol>
+    <symbol id="ico-envelope" viewBox="0 0 512 512">
+      <path
+        d="M48 64C21.5 64 0 85.5 0 112c0 15.1 7.1 29.3 19.2 38.4L236.8 313.6c11.4 8.5 27 8.5 38.4 0L492.8 150.4c12.1-9.1 19.2-23.3 19.2-38.4c0-26.5-21.5-48-48-48L48 64zM0 176L0 384c0 35.3 28.7 64 64 64l384 0c35.3 0 64-28.7 64-64l0-208L294.4 339.2c-22.8 17.1-54 17.1-76.8 0L0 176z" />
+    </symbol>
+  </svg>
   <div id="kh-bar">
     <div id="kh-goku-wrap">
       <div id="kh-aura"></div>
@@ -183,262 +198,270 @@
   </header>
 
   <main id="main-content">
-  <!-- HERO -->
-  <section id="home" class="hero">
-    <div class="container">
-      <div class="hero-grid">
+    <!-- HERO -->
+    <section id="home" class="hero">
+      <div class="container">
+        <div class="hero-grid">
 
-        <div class="hero-left">
-          <div class="status-badge">
-            <span class="status-dot"></span>
-            <span>Open to Internship Opportunities &bull; CBIT Hyderabad</span>
-          </div>
-          <h1>
-            HEMANTH SAI<br /><span class="gradient-text">CHARAGUNDLA</span>
-          </h1>
-          <p class="hero-subtitle">Data Scientist &middot; AI/ML Engineer</p>
-          <p class="subtitle"></p>
-          <p class="hero-desc">
-            I turn large, messy datasets into decisions: PostgreSQL warehouses and ETL pipelines, machine learning
-            models with explainability, and Power BI dashboards, shipped as deployed apps. Currently seeking
-            internships in data science, data analytics, ML engineering and data engineering.
-          </p>
+          <div class="hero-left">
+            <div class="status-badge">
+              <span class="status-dot"></span>
+              <span>Open to Internship Opportunities &bull; CBIT Hyderabad</span>
+            </div>
+            <h1>
+              HEMANTH SAI<br /><span class="gradient-text">CHARAGUNDLA</span>
+            </h1>
+            <p class="hero-subtitle">Data Scientist &middot; AI/ML Engineer</p>
+            <p class="subtitle"></p>
+            <p class="hero-desc">
+              I turn large, messy datasets into decisions: PostgreSQL warehouses and ETL pipelines, machine learning
+              models with explainability, and Power BI dashboards, shipped as deployed apps. Currently seeking
+              internships in data science, data analytics, ML engineering and data engineering.
+            </p>
 
-          <!-- Skill Chips (Hero Section) -->
-          <div class="hero-chips">
-            <span class="chip"><i data-lucide="brain"></i> Data Science</span>
-            <span class="chip"><i data-lucide="brain"></i> Machine Learning</span>
-            <span class="chip"><i data-lucide="bar-chart-3"></i> Data Analytics</span>
-            <span class="chip"><i data-lucide="code-2"></i> AI</span>
-            <span class="chip"><i data-lucide="database"></i> Data Engineering</span>
+            <!-- Skill Chips (Hero Section) -->
+            <div class="hero-chips">
+              <span class="chip"><i data-lucide="brain"></i> Data Science</span>
+              <span class="chip"><i data-lucide="brain"></i> Machine Learning</span>
+              <span class="chip"><i data-lucide="bar-chart-3"></i> Data Analytics</span>
+              <span class="chip"><i data-lucide="code-2"></i> AI</span>
+              <span class="chip"><i data-lucide="database"></i> Data Engineering</span>
+            </div>
+
+            <div class="buttons">
+              <a href="#projects" class="primary btn">View My Work <i data-lucide="arrow-up-right"></i></a>
+              <a href="assets/Hemanth_Sai_resume.pdf" download="Hemanth_Sai_Resume.pdf" class="secondary btn">Download
+                Resume <i data-lucide="download"></i></a>
+            </div>
+
+            <div class="socials">
+              <a href="https://github.com/Hemanthsai456" target="_blank" aria-label="GitHub"><svg class="ico"
+                  aria-hidden="true">
+                  <use href="#ico-github" />
+                </svg></a>
+              <a href="https://www.linkedin.com/in/hemanthsai456" target="_blank" aria-label="LinkedIn"><svg class="ico"
+                  aria-hidden="true">
+                  <use href="#ico-linkedin" />
+                </svg></a>
+              <a href="https://leetcode.com/u/Hemanthsai456/" target="_blank" aria-label="LeetCode">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="leetcode-icon">
+                  <path
+                    d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.076-1.878l-2.898-2.898a1.407 1.407 0 0 0-1.99 0l-1.089 1.089a1.407 1.407 0 0 0 0 1.99l.956.956c.473.473.303 1.267-.282 1.547l-.022.01c-.13.06-.275.093-.429.093h-.002c-.347 0-.68-.138-.925-.383l-3.473-3.473a1.408 1.408 0 0 0-1.99 0l-3.238 3.238a1.407 1.407 0 0 0 0 1.99l5.068 5.068a1.407 1.407 0 0 0 1.99 0l7.265-7.266a1.407 1.407 0 0 0 0-1.99l-1.155-1.155c-.473-.473-1.267-.303-1.547.282l-.01.022c-.06.13-.093.275-.093.429v.002c0 .347.138.68.383.925l2.456 2.456a1.407 1.407 0 0 0 1.99 0l1.155-1.155a1.407 1.407 0 0 0 0-1.99l-6.19-6.19a1.407 1.407 0 0 0-.996-.413z" />
+                </svg>
+              </a>
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hemanthsai.ch456@gmail.com" target="_blank"
+                rel="noopener noreferrer" aria-label="Email">
+                <svg class="ico" aria-hidden="true">
+                  <use href="#ico-envelope" />
+                </svg>
+              </a>
+            </div>
           </div>
 
-          <div class="buttons">
-            <a href="#projects" class="primary btn">View My Work <i data-lucide="arrow-up-right"></i></a>
-            <a href="assets/Hemanth_Sai_resume.pdf" download="Hemanth_Sai_Resume.pdf" class="secondary btn">Download
-              Resume <i data-lucide="download"></i></a>
+          <div class="hero-right">
+            <div class="visualizer-container">
+              <!-- Animated CSS rings/orbits -->
+              <div class="orb-orbit purple-orbit"></div>
+              <div class="orb-orbit blue-orbit"></div>
+              <div class="orb-orbit white-orbit"></div>
+              <div class="main-orb"></div>
+            </div>
           </div>
 
-          <div class="socials">
-            <a href="https://github.com/Hemanthsai456" target="_blank" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg></a>
-            <a href="https://www.linkedin.com/in/hemanthsai456" target="_blank" aria-label="LinkedIn"><svg class="ico" aria-hidden="true"><use href="#ico-linkedin"/></svg></a>
-            <a href="https://leetcode.com/u/Hemanthsai456/" target="_blank" aria-label="LeetCode">
-              <svg viewBox="0 0 24 24" fill="currentColor" class="leetcode-icon">
-                <path
-                  d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.076-1.878l-2.898-2.898a1.407 1.407 0 0 0-1.99 0l-1.089 1.089a1.407 1.407 0 0 0 0 1.99l.956.956c.473.473.303 1.267-.282 1.547l-.022.01c-.13.06-.275.093-.429.093h-.002c-.347 0-.68-.138-.925-.383l-3.473-3.473a1.408 1.408 0 0 0-1.99 0l-3.238 3.238a1.407 1.407 0 0 0 0 1.99l5.068 5.068a1.407 1.407 0 0 0 1.99 0l7.265-7.266a1.407 1.407 0 0 0 0-1.99l-1.155-1.155c-.473-.473-1.267-.303-1.547.282l-.01.022c-.06.13-.093.275-.093.429v.002c0 .347.138.68.383.925l2.456 2.456a1.407 1.407 0 0 0 1.99 0l1.155-1.155a1.407 1.407 0 0 0 0-1.99l-6.19-6.19a1.407 1.407 0 0 0-.996-.413z" />
-              </svg>
-            </a>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hemanthsai.ch456@gmail.com" target="_blank"
-              rel="noopener noreferrer" aria-label="Email">
-              <svg class="ico" aria-hidden="true"><use href="#ico-envelope"/></svg>
-            </a>
-          </div>
         </div>
 
-        <div class="hero-right">
-          <div class="visualizer-container">
-            <!-- Animated CSS rings/orbits -->
-            <div class="orb-orbit purple-orbit"></div>
-            <div class="orb-orbit blue-orbit"></div>
-            <div class="orb-orbit white-orbit"></div>
-            <div class="main-orb"></div>
+        <!-- Cohesive Typographic Proof Strip -->
+        <div class="hero-proof-strip">
+          <div class="proof-item">
+            <span class="proof-number">16.3M+</span>
+            <span class="proof-label">Healthcare Records Warehoused</span>
+          </div>
+          <div class="proof-divider"></div>
+          <div class="proof-item">
+            <span class="proof-number">21%</span>
+            <span class="proof-label">Lower RMSE on Unseen Movies</span>
+          </div>
+          <div class="proof-divider"></div>
+          <div class="proof-item">
+            <span class="proof-number">8.80</span>
+            <span class="proof-label">CGPA &bull; CBIT Hyderabad</span>
+          </div>
+          <div class="proof-divider"></div>
+          <div class="proof-item">
+            <span class="proof-number">14</span>
+            <span class="proof-label">Projects Built &amp; Documented</span>
           </div>
         </div>
-
       </div>
+    </section>
 
-      <!-- Cohesive Typographic Proof Strip -->
-      <div class="hero-proof-strip">
-        <div class="proof-item">
-          <span class="proof-number">16.3M+</span>
-          <span class="proof-label">Healthcare Records Warehoused</span>
+    <!-- FEATURED TECHNOLOGIES STRIP -->
+    <div class="tech-strip">
+      <div class="container tech-strip-inner">
+        <p class="tech-strip-title">Core Stack</p>
+        <div class="tech-carousel">
+          <div class="tech-item"><i data-lucide="terminal"></i><span>Python</span></div>
+          <div class="tech-item"><i data-lucide="database"></i><span>PostgreSQL</span></div>
+          <div class="tech-item"><i data-lucide="bar-chart-3"></i><span>Power BI</span></div>
+          <div class="tech-item"><i data-lucide="brain"></i><span>Scikit-Learn</span></div>
+          <div class="tech-item"><i data-lucide="binary"></i><span>Pandas &amp; NumPy</span></div>
+          <div class="tech-item"><i data-lucide="atom"></i><span>React</span></div>
+          <div class="tech-item"><i data-lucide="cpu"></i><span>Next.js</span></div>
+          <div class="tech-item"><i data-lucide="code-2"></i><span>JavaScript</span></div>
+          <div class="tech-item"><i data-lucide="git-branch"></i><span>Git &amp; GitHub</span></div>
         </div>
-        <div class="proof-divider"></div>
-        <div class="proof-item">
-          <span class="proof-number">21%</span>
-          <span class="proof-label">Lower RMSE on Unseen Movies</span>
-        </div>
-        <div class="proof-divider"></div>
-        <div class="proof-item">
-          <span class="proof-number">8.80</span>
-          <span class="proof-label">CGPA &bull; CBIT Hyderabad</span>
-        </div>
-        <div class="proof-divider"></div>
-        <div class="proof-item">
-          <span class="proof-number">14</span>
-          <span class="proof-label">Projects Built &amp; Documented</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- FEATURED TECHNOLOGIES STRIP -->
-  <div class="tech-strip">
-    <div class="container tech-strip-inner">
-      <p class="tech-strip-title">Core Stack</p>
-      <div class="tech-carousel">
-        <div class="tech-item"><i data-lucide="terminal"></i><span>Python</span></div>
-        <div class="tech-item"><i data-lucide="database"></i><span>PostgreSQL</span></div>
-        <div class="tech-item"><i data-lucide="bar-chart-3"></i><span>Power BI</span></div>
-        <div class="tech-item"><i data-lucide="brain"></i><span>Scikit-Learn</span></div>
-        <div class="tech-item"><i data-lucide="binary"></i><span>Pandas &amp; NumPy</span></div>
-        <div class="tech-item"><i data-lucide="atom"></i><span>React</span></div>
-        <div class="tech-item"><i data-lucide="cpu"></i><span>Next.js</span></div>
-        <div class="tech-item"><i data-lucide="code-2"></i><span>JavaScript</span></div>
-        <div class="tech-item"><i data-lucide="git-branch"></i><span>Git &amp; GitHub</span></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- ABOUT -->
-  <section id="about" class="about">
-    <div class="container">
-      <div class="about-layout">
-        <div class="about-editorial">
-          <div class="eyebrow">EDITORIAL</div>
-          <h2>Crafting Data <span>Intelligence</span></h2>
-          <p class="about-description">
-            I'm an AI &amp; Data Science student at Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad,
-            with an <span>8.80/10 CGPA</span>. I work across the full data lifecycle: designing star-schema
-            warehouses and ETL pipelines, building and explaining machine learning models with SHAP, and turning
-            results into Power BI dashboards and deployed apps.
-
-            <br />
-
-            I care about measurable results. Every project here names its data scale, the baseline it was compared
-            against, and what changed because of it.
-          </p>
-        </div>
-
       </div>
     </div>
-  </section>
 
-  <!-- SKILLS -->
-  <section id="skills" class="skills">
-    <div class="container">
-      <h2>Technical <span>Arsenal</span></h2>
+    <!-- ABOUT -->
+    <section id="about" class="about">
+      <div class="container">
+        <div class="about-layout">
+          <div class="about-editorial">
+            <div class="eyebrow">EDITORIAL</div>
+            <h2>Crafting Data <span>Intelligence</span></h2>
+            <p class="about-description">
+              I'm an AI &amp; Data Science student at Chaitanya Bharathi Institute of Technology (CBIT), Hyderabad,
+              with an <span>8.80/10 CGPA</span>. I work across the full data lifecycle: designing star-schema
+              warehouses and ETL pipelines, building and explaining machine learning models with SHAP, and turning
+              results into Power BI dashboards and deployed apps.
 
-      <div class="skill-grid">
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <div class="skill-icon-container"><i data-lucide="brain"></i></div>
-            <h3>Data Science &amp; ML</h3>
-          </div>
-          <div class="skill-items">
-            <span>Scikit-Learn</span>
-            <span>XGBoost</span>
-            <span>TensorFlow</span>
-            <span>NLP</span>
-            <span>Recommendation Engines</span>
-            <span>SHAP &amp; LIME</span>
-            <span>PCA &amp; Clustering</span>
-            <span>Statistical Modeling</span>
-          </div>
-        </div>
+              <br />
 
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <div class="skill-icon-container"><i data-lucide="database"></i></div>
-            <h3>Data Engineering</h3>
+              I care about measurable results. Every project here names its data scale, the baseline it was compared
+              against, and what changed because of it.
+            </p>
           </div>
-          <div class="skill-items">
-            <span>PostgreSQL</span>
-            <span>Star Schema</span>
-            <span>Dimensional Modeling</span>
-            <span>ETL Pipelines</span>
-            <span>Data Quality Checks</span>
-            <span>Materialized Views</span>
-            <span>Query Optimization</span>
-            <span>PL/pgSQL</span>
-          </div>
-        </div>
 
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <div class="skill-icon-container"><i data-lucide="bar-chart-3"></i></div>
-            <h3>Analytics &amp; BI</h3>
-          </div>
-          <div class="skill-items">
-            <span>Power BI</span>
-            <span>DAX</span>
-            <span>Power Query</span>
-            <span>Tableau</span>
-            <span>Excel</span>
-            <span>Exploratory Data Analysis</span>
-            <span>Interactive Dashboards</span>
-            <span>Plotly</span>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <div class="skill-icon-container"><i data-lucide="code-2"></i></div>
-            <h3>Full Stack &amp; Deployment</h3>
-          </div>
-          <div class="skill-items">
-            <span>React</span>
-            <span>Next.js</span>
-            <span>TypeScript</span>
-            <span>Node.js</span>
-            <span>FastAPI</span>
-            <span>REST APIs</span>
-            <span>Streamlit</span>
-            <span>Docker</span>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <div class="skill-icon-container"><i data-lucide="terminal"></i></div>
-            <h3>Languages</h3>
-          </div>
-          <div class="skill-items">
-            <span>Python</span>
-            <span>SQL</span>
-            <span>R</span>
-            <span>C++</span>
-            <span>Java</span>
-            <span>JavaScript</span>
-          </div>
-        </div>
-
-        <div class="skill-card">
-          <div class="skill-card-header">
-            <div class="skill-icon-container"><i data-lucide="git-branch"></i></div>
-            <h3>Tools</h3>
-          </div>
-          <div class="skill-items">
-            <span>Git &amp; GitHub</span>
-            <span>Jupyter Notebook</span>
-            <span>VS Code</span>
-            <span>pgAdmin</span>
-            <span>Google Sheets API</span>
-            <span>Firebase Auth</span>
-          </div>
         </div>
       </div>
+    </section>
 
-      <div class="tag-cloud">
-        <span>Python</span><span>SQL</span><span>PostgreSQL</span><span>C++</span>
-        <span>ETL</span><span>Star Schema</span><span>Power BI</span><span>Tableau</span>
-        <span>Pandas</span><span>NumPy</span><span>Scikit-Learn</span><span>TensorFlow</span><span>Plotly</span>
-        <span>Streamlit</span><span>Git</span><span>GitHub</span><span>Jupyter Notebook</span>
-        <span>VS Code</span><span>TypeScript</span><span>React</span><span>Next.js</span>
+    <!-- SKILLS -->
+    <section id="skills" class="skills">
+      <div class="container">
+        <h2>Technical <span>Arsenal</span></h2>
+
+        <div class="skill-grid">
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-container"><i data-lucide="brain"></i></div>
+              <h3>Data Science &amp; ML</h3>
+            </div>
+            <div class="skill-items">
+              <span>Scikit-Learn</span>
+              <span>XGBoost</span>
+              <span>TensorFlow</span>
+              <span>NLP</span>
+              <span>Recommendation Engines</span>
+              <span>SHAP &amp; LIME</span>
+              <span>PCA &amp; Clustering</span>
+              <span>Statistical Modeling</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-container"><i data-lucide="database"></i></div>
+              <h3>Data Engineering</h3>
+            </div>
+            <div class="skill-items">
+              <span>PostgreSQL</span>
+              <span>Star Schema</span>
+              <span>Dimensional Modeling</span>
+              <span>ETL Pipelines</span>
+              <span>Data Quality Checks</span>
+              <span>Materialized Views</span>
+              <span>Query Optimization</span>
+              <span>PL/pgSQL</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-container"><i data-lucide="bar-chart-3"></i></div>
+              <h3>Analytics &amp; BI</h3>
+            </div>
+            <div class="skill-items">
+              <span>Power BI</span>
+              <span>DAX</span>
+              <span>Power Query</span>
+              <span>Tableau</span>
+              <span>Excel</span>
+              <span>Exploratory Data Analysis</span>
+              <span>Interactive Dashboards</span>
+              <span>Plotly</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-container"><i data-lucide="code-2"></i></div>
+              <h3>Full Stack &amp; Deployment</h3>
+            </div>
+            <div class="skill-items">
+              <span>React</span>
+              <span>Next.js</span>
+              <span>TypeScript</span>
+              <span>Node.js</span>
+              <span>FastAPI</span>
+              <span>REST APIs</span>
+              <span>Streamlit</span>
+              <span>Docker</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-container"><i data-lucide="terminal"></i></div>
+              <h3>Languages</h3>
+            </div>
+            <div class="skill-items">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>R</span>
+              <span>C++</span>
+              <span>Java</span>
+              <span>JavaScript</span>
+            </div>
+          </div>
+
+          <div class="skill-card">
+            <div class="skill-card-header">
+              <div class="skill-icon-container"><i data-lucide="git-branch"></i></div>
+              <h3>Tools</h3>
+            </div>
+            <div class="skill-items">
+              <span>Git &amp; GitHub</span>
+              <span>Jupyter Notebook</span>
+              <span>VS Code</span>
+              <span>pgAdmin</span>
+              <span>Google Sheets API</span>
+              <span>Firebase Auth</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="tag-cloud">
+          <span>Python</span><span>SQL</span><span>PostgreSQL</span><span>C++</span>
+          <span>ETL</span><span>Star Schema</span><span>Power BI</span><span>Tableau</span>
+          <span>Pandas</span><span>NumPy</span><span>Scikit-Learn</span><span>TensorFlow</span><span>Plotly</span>
+          <span>Streamlit</span><span>Git</span><span>GitHub</span><span>Jupyter Notebook</span>
+          <span>VS Code</span><span>TypeScript</span><span>React</span><span>Next.js</span>
+        </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- PROJECTS -->
-  <section id="projects" class="projects">
-    <div class="container">
-      <h2>Featured <span>Solutions</span></h2>
+    <!-- PROJECTS -->
+    <section id="projects" class="projects">
+      <div class="container">
+        <h2>Featured <span>Solutions</span></h2>
 
-      <p class="section-description">Explore projects across data engineering, machine learning, analytics, and software development. Selected projects include technical documentation, demos, or architecture details where available.</p>
-      <br />
+        <p class="section-description">Explore projects across data engineering, machine learning, analytics, and software development. Selected projects include technical documentation, demos, or architecture details where available.</p>
+        <br />
 
-      <div class="project-grid" id="featured-project-grid">
-        <!-- PRE-RENDERED-FEATURED-PROJECTS-START -->
+        <div class="project-grid" id="featured-project-grid">
+          <!-- PRE-RENDERED-FEATURED-PROJECTS-START -->
         <div class="project-card">
           <div class="project-header">
             <div class="project-icon-box"><i data-lucide="database"></i></div>
@@ -466,7 +489,7 @@
             <span>SQL Analytics</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform" target="_blank" class="btn-icon" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+            <a href="https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform" target="_blank" class="btn-icon" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg> GitHub</a>
             <a href="https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform/tree/main/DOCS" target="_blank" class="btn-text" aria-label="Case Study"><i data-lucide="arrow-up-right"></i> Case Study</a>
           </div>
         </div>
@@ -497,7 +520,7 @@
             <span>Streamlit</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Hemanthsai456/Medical-Inventory-Forecasting-Decision-Support-System" target="_blank" class="btn-icon" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+            <a href="https://github.com/Hemanthsai456/Medical-Inventory-Forecasting-Decision-Support-System" target="_blank" class="btn-icon" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg> GitHub</a>
             <a href="https://hemanthsai-medical-inventory-decision-support.streamlit.app/" target="_blank" class="btn-icon" aria-label="Live Demo"><i data-lucide="external-link"></i> Live Demo</a>
             <a href="https://github.com/Hemanthsai456/Medical-Inventory-Forecasting-Decision-Support-System/tree/main/documentation" target="_blank" class="btn-text" aria-label="Case Study"><i data-lucide="arrow-up-right"></i> Case Study</a>
           </div>
@@ -529,7 +552,7 @@
             <span>VGGish</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Hemanthsai456/Multimodal-Cold-Start-Movie-Recommender" target="_blank" class="btn-icon" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+            <a href="https://github.com/Hemanthsai456/Multimodal-Cold-Start-Movie-Recommender" target="_blank" class="btn-icon" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg> GitHub</a>
             <a href="https://hemanth-cold-start-user-based-movie-recommendation.streamlit.app/" target="_blank" class="btn-icon" aria-label="Live Demo"><i data-lucide="external-link"></i> Live Demo</a>
           </div>
         </div>
@@ -560,7 +583,7 @@
             <span>PostgreSQL</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Hemanthsai456/NIDHI" target="_blank" class="btn-icon" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+            <a href="https://github.com/Hemanthsai456/NIDHI" target="_blank" class="btn-icon" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg> GitHub</a>
             <a href="https://nidhiapp.vercel.app" target="_blank" class="btn-icon" aria-label="Live Demo"><i data-lucide="external-link"></i> Live Demo</a>
           </div>
         </div>
@@ -591,7 +614,7 @@
             <span>SHAP</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Hemanthsai456/Human-Decision-Intelligence" target="_blank" class="btn-icon" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+            <a href="https://github.com/Hemanthsai456/Human-Decision-Intelligence" target="_blank" class="btn-icon" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg> GitHub</a>
             <a href="https://github.com/Hemanthsai456/Human-Decision-Intelligence/tree/main/reports" target="_blank" class="btn-text" aria-label="Case Study"><i data-lucide="arrow-up-right"></i> Case Study</a>
           </div>
         </div>
@@ -622,232 +645,245 @@
             <span>Plotly</span>
           </div>
           <div class="project-links">
-            <a href="https://github.com/Hemanthsai456/Data-Center-Resource-Analytics" target="_blank" class="btn-icon" aria-label="GitHub"><i data-lucide="github"></i> GitHub</a>
+            <a href="https://github.com/Hemanthsai456/Data-Center-Resource-Analytics" target="_blank" class="btn-icon" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg> GitHub</a>
           </div>
         </div>
         <!-- PRE-RENDERED-FEATURED-PROJECTS-END -->
-      </div>
-
-      <div class="view-all-projects-wrap">
-        <a href="projects/" class="view-all-projects-btn">
-          <span>View All Projects</span>
-          <i data-lucide="arrow-right"></i>
-        </a>
-      </div>
-
-    </div>
-  </section>
-
-  <!-- EXPERIENCE -->
-  <section id="experience" class="experience">
-    <div class="container">
-      <h2><span>Experience</span></h2>
-
-      <div class="timeline">
-
-        <!-- Evernorth Early Internship Program -->
-        <div class="exp-item">
-          <div class="exp-dot"></div>
-
-          <div class="exp-content">
-            <h3>Evernorth Early Internship Program</h3>
-            <h4>Selected Participant</h4>
-
-            <p class="experience-description">
-              Participating in a four-month industry-oriented AI/ML training program conducted by CBIT
-              in collaboration with EverNorth (Cigna), focused on Artificial Intelligence, machine learning,
-              deep learning, generative AI, NLP, and healthcare applications.
-            </p>
-
-            <span>2026 – Present</span>
-
-            <ul>
-              <li>
-                Participating in structured technical training focused on
-                industry practices, applied problem solving, and real-world
-                industrial case studies.
-              </li>
-              <li>
-                Currently undergoing training in Artificial Intelligence, with
-                additional technical and industry-focused modules progressing
-                throughout the program.
-              </li>
-              <li>
-                Applying concepts through guided learning and practical case
-                studies designed around real-world engineering scenarios.
-              </li>
-            </ul>
-
-            <p class="tech-stack">
-              <strong>Current Focus:</strong>
-              Artificial Intelligence • Industry Practices • Applied Case Studies
-            </p>
-          </div>
         </div>
 
-
-        <!-- Independent Projects -->
-        <div class="exp-item">
-          <div class="exp-dot"></div>
-
-          <div class="exp-content">
-            <h3>Independent AI, Data &amp; ML Projects</h3>
-            <h4>Personal &amp; Academic Projects</h4>
-
-            <p class="experience-description">
-              End-to-end data, machine learning and full-stack projects, each documented with its data, methods and
-              results.
-            </p>
-
-            <span>2024 – Present</span>
-
-            <ul>
-              <li>
-                Designed a PostgreSQL star-schema warehouse (8 dimensions, 1 fact table) over 16.3M+ hospital
-                discharge records, with staging, data-quality validation, ETL audit logging and 11 analytics views.
-              </li>
-              <li>
-                Benchmarked 14 regression models and ensembles for medical inventory demand, selected a tuned
-                Gradient Boosting model, and deployed a multi-page Streamlit app with SHAP explanations and K-Means
-                segmentation.
-              </li>
-              <li>
-                Built a multimodal cold-start movie recommender using CLIP and VGGish embeddings, reducing RMSE by about
-                21% on movies unseen in training against a global-mean baseline.
-              </li>
-              <li>
-                Shipped NIDHI, a full-stack AI investor app (React, TypeScript, FastAPI, PostgreSQL) with Firebase
-                authentication and a Gemini assistant grounded in each user's holdings.
-              </li>
-              <li>
-                Analyzed 105,000 held-out decisions with mixed-effects models, PCA and XGBoost (70.95% test accuracy,
-                0.79 ROC-AUC), and built Power BI dashboards for transport and anime data.
-              </li>
-            </ul>
-
-            <p class="tech-stack">
-              <strong>Tech Stack:</strong>
-              Python • SQL • PostgreSQL • Power BI • Scikit-Learn • XGBoost • SHAP • Pandas • NumPy • R • React •
-              TypeScript • FastAPI • Streamlit • Git • GitHub
-            </p>
-          </div>
+        <div class="view-all-projects-wrap">
+          <a href="projects/" class="view-all-projects-btn">
+            <span>View All Projects</span>
+            <i data-lucide="arrow-right"></i>
+          </a>
         </div>
 
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CONTACT -->
-  <section id="contact" class="contact">
-    <div class="container">
+    <!-- EXPERIENCE -->
+    <section id="experience" class="experience">
+      <div class="container">
+        <h2><span>Experience</span></h2>
 
-      <div class="availability-badge">
-        <span>🟢</span>
-        <span>Open to Internship Opportunities</span>
+        <div class="timeline">
+
+          <!-- Evernorth Early Internship Program -->
+          <div class="exp-item">
+            <div class="exp-dot"></div>
+
+            <div class="exp-content">
+              <h3>Evernorth Early Internship Program</h3>
+              <h4>Selected Participant</h4>
+
+              <p class="experience-description">
+                Participating in a four-month industry-oriented AI/ML training program conducted by CBIT
+                in collaboration with EverNorth (Cigna), focused on Artificial Intelligence, machine learning,
+                deep learning, generative AI, NLP, and healthcare applications.
+              </p>
+
+              <span>2026 – Present</span>
+
+              <ul>
+                <li>
+                  Participating in structured technical training focused on
+                  industry practices, applied problem solving, and real-world
+                  industrial case studies.
+                </li>
+                <li>
+                  Currently undergoing training in Artificial Intelligence, with
+                  additional technical and industry-focused modules progressing
+                  throughout the program.
+                </li>
+                <li>
+                  Applying concepts through guided learning and practical case
+                  studies designed around real-world engineering scenarios.
+                </li>
+              </ul>
+
+              <p class="tech-stack">
+                <strong>Current Focus:</strong>
+                Artificial Intelligence • Industry Practices • Applied Case Studies
+              </p>
+            </div>
+          </div>
+
+
+          <!-- Independent Projects -->
+          <div class="exp-item">
+            <div class="exp-dot"></div>
+
+            <div class="exp-content">
+              <h3>Independent AI, Data &amp; ML Projects</h3>
+              <h4>Personal &amp; Academic Projects</h4>
+
+              <p class="experience-description">
+                End-to-end data, machine learning and full-stack projects, each documented with its data, methods and
+                results.
+              </p>
+
+              <span>2024 – Present</span>
+
+              <ul>
+                <li>
+                  Designed a PostgreSQL star-schema warehouse (8 dimensions, 1 fact table) over 16.3M+ hospital
+                  discharge records, with staging, data-quality validation, ETL audit logging and 11 analytics views.
+                </li>
+                <li>
+                  Benchmarked 14 regression models and ensembles for medical inventory demand, selected a tuned
+                  Gradient Boosting model, and deployed a multi-page Streamlit app with SHAP explanations and K-Means
+                  segmentation.
+                </li>
+                <li>
+                  Built a multimodal cold-start movie recommender using CLIP and VGGish embeddings, reducing RMSE by
+                  about
+                  21% on movies unseen in training against a global-mean baseline.
+                </li>
+                <li>
+                  Shipped NIDHI, a full-stack AI investor app (React, TypeScript, FastAPI, PostgreSQL) with Firebase
+                  authentication and a Gemini assistant grounded in each user's holdings.
+                </li>
+                <li>
+                  Analyzed 105,000 held-out decisions with mixed-effects models, PCA and XGBoost (70.95% test accuracy,
+                  0.79 ROC-AUC), and built Power BI dashboards for transport and anime data.
+                </li>
+              </ul>
+
+              <p class="tech-stack">
+                <strong>Tech Stack:</strong>
+                Python • SQL • PostgreSQL • Power BI • Scikit-Learn • XGBoost • SHAP • Pandas • NumPy • R • React •
+                TypeScript • FastAPI • Streamlit • Git • GitHub
+              </p>
+            </div>
+          </div>
+
+        </div>
       </div>
-      <br />
-      <h2>Let's <span>Connect</span></h2>
+    </section>
 
-      <p class="contact-description">
-        I'm looking for internships in data science, data analytics, machine learning engineering and data
-        engineering. Happy to talk through any project here: the data, the methods, and what I would change next time.
-      </p>
-      <br />
-      <div class="contact-container">
-        <div class="contact-left">
-          <div class="contact-info-grid">
-            <p>
-              <a href="mailto:hemanthsai.ch456@gmail.com">
-                <i data-lucide="mail"></i> hemanthsai.ch456@gmail.com
-              </a>
-            </p>
-            <p>
-              <a href="https://www.linkedin.com/in/hemanthsai456" target="_blank">
-                <svg class="ico" aria-hidden="true"><use href="#ico-linkedin"/></svg> linkedin.com/in/hemanthsai456
-              </a>
-            </p>
-            <p>
-              <a href="https://github.com/Hemanthsai456" target="_blank">
-                <svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg> github.com/Hemanthsai456
-              </a>
-            </p>
-            <p>
-              <a href="https://leetcode.com/u/Hemanthsai456/" target="_blank" class="leetcode-contact-link">
-                <svg viewBox="0 0 24 24" fill="currentColor" class="contact-leetcode-icon">
+    <!-- CONTACT -->
+    <section id="contact" class="contact">
+      <div class="container">
+
+        <div class="availability-badge">
+          <span>🟢</span>
+          <span>Open to Internship Opportunities</span>
+        </div>
+        <br />
+        <h2>Let's <span>Connect</span></h2>
+
+        <p class="contact-description">
+          I'm looking for internships in data science, data analytics, machine learning engineering and data
+          engineering. Happy to talk through any project here: the data, the methods, and what I would change next time.
+        </p>
+        <br />
+        <div class="contact-container">
+          <div class="contact-left">
+            <div class="contact-info-grid">
+              <p>
+                <a href="mailto:hemanthsai.ch456@gmail.com">
+                  <i data-lucide="mail"></i> hemanthsai.ch456@gmail.com
+                </a>
+              </p>
+              <p>
+                <a href="https://www.linkedin.com/in/hemanthsai456" target="_blank">
+                  <svg class="ico" aria-hidden="true">
+                    <use href="#ico-linkedin" />
+                  </svg> linkedin.com/in/hemanthsai456
+                </a>
+              </p>
+              <p>
+                <a href="https://github.com/Hemanthsai456" target="_blank">
+                  <svg class="ico" aria-hidden="true">
+                    <use href="#ico-github" />
+                  </svg> github.com/Hemanthsai456
+                </a>
+              </p>
+              <p>
+                <a href="https://leetcode.com/u/Hemanthsai456/" target="_blank" class="leetcode-contact-link">
+                  <svg viewBox="0 0 24 24" fill="currentColor" class="contact-leetcode-icon">
+                    <path
+                      d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.076-1.878l-2.898-2.898a1.407 1.407 0 0 0-1.99 0l-1.089 1.089a1.407 1.407 0 0 0 0 1.99l.956.956c.473.473.303 1.267-.282 1.547l-.022.01c-.13.06-.275.093-.429.093h-.002c-.347 0-.68-.138-.925-.383l-3.473-3.473a1.408 1.408 0 0 0-1.99 0l-3.238 3.238a1.407 1.407 0 0 0 0 1.99l5.068 5.068a1.407 1.407 0 0 0 1.99 0l7.265-7.266a1.407 1.407 0 0 0 0-1.99l-1.155-1.155c-.473-.473-1.267-.303-1.547.282l-.01.022c-.06.13-.093.275-.093.429v.002c0 .347.138.68.383.925l2.456 2.456a1.407 1.407 0 0 0 1.99 0l1.155-1.155a1.407 1.407 0 0 0 0-1.99l-6.19-6.19a1.407 1.407 0 0 0-.996-.413z" />
+                  </svg> leetcode.com/u/Hemanthsai456
+                </a>
+              </p>
+              <p><i data-lucide="map-pin"></i> Hyderabad, India</p>
+            </div>
+          </div>
+
+          <div class="contact-right">
+            <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
+              <input type="hidden" name="access_key" value="c7e76df5-9a40-437c-8f75-6bf77fdf9829">
+              <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
+
+              <div class="form-group">
+                <label for="name">Name</label>
+                <input type="text" id="name" name="name" required placeholder="Your Name">
+              </div>
+
+              <div class="form-group">
+                <label for="email">Email</label>
+                <input type="email" id="email" name="email" required placeholder="your.email@example.com">
+              </div>
+
+              <div class="form-group">
+                <label for="subject">Subject</label>
+                <input type="text" id="subject" name="subject" required placeholder="Subject">
+              </div>
+
+              <div class="form-group">
+                <label for="message">Message</label>
+                <textarea id="message" name="message" required placeholder="Type your message here..."></textarea>
+              </div>
+
+              <button type="submit" class="primary btn" id="form-submit-btn">
+                <span>Send Message</span> <i data-lucide="send"></i>
+              </button>
+              <p class="form-response-time">
+                I usually respond within 24-48 hours.
+              </p>
+              <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
+            </form>
+          </div>
+        </div>
+
+        <!-- Premium Footer -->
+        <footer class="premium-footer">
+          <div class="footer-top">
+            <div class="footer-brand">
+              <a href="#home" class="logo">HS<span>.</span></a>
+              <p class="footer-tagline">Engineering Intelligent Solutions for Real-World Problems.</p>
+            </div>
+            <div class="footer-links">
+              <a href="https://github.com/Hemanthsai456" target="_blank" aria-label="GitHub"><svg class="ico"
+                  aria-hidden="true">
+                  <use href="#ico-github" />
+                </svg></a>
+              <a href="https://www.linkedin.com/in/hemanthsai456" target="_blank" aria-label="LinkedIn"><svg class="ico"
+                  aria-hidden="true">
+                  <use href="#ico-linkedin" />
+                </svg></a>
+              <a href="https://leetcode.com/u/Hemanthsai456/" target="_blank" aria-label="LeetCode">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="footer-leetcode-icon">
                   <path
                     d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.076-1.878l-2.898-2.898a1.407 1.407 0 0 0-1.99 0l-1.089 1.089a1.407 1.407 0 0 0 0 1.99l.956.956c.473.473.303 1.267-.282 1.547l-.022.01c-.13.06-.275.093-.429.093h-.002c-.347 0-.68-.138-.925-.383l-3.473-3.473a1.408 1.408 0 0 0-1.99 0l-3.238 3.238a1.407 1.407 0 0 0 0 1.99l5.068 5.068a1.407 1.407 0 0 0 1.99 0l7.265-7.266a1.407 1.407 0 0 0 0-1.99l-1.155-1.155c-.473-.473-1.267-.303-1.547.282l-.01.022c-.06.13-.093.275-.093.429v.002c0 .347.138.68.383.925l2.456 2.456a1.407 1.407 0 0 0 1.99 0l1.155-1.155a1.407 1.407 0 0 0 0-1.99l-6.19-6.19a1.407 1.407 0 0 0-.996-.413z" />
-                </svg> leetcode.com/u/Hemanthsai456
+                </svg>
               </a>
-            </p>
-            <p><i data-lucide="map-pin"></i> Hyderabad, India</p>
+              <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hemanthsai.ch456@gmail.com" target="_blank"
+                rel="noopener noreferrer" aria-label="Email">
+                <svg class="ico" aria-hidden="true">
+                  <use href="#ico-envelope" />
+                </svg>
+              </a>
+            </div>
           </div>
-        </div>
-
-        <div class="contact-right">
-          <form id="contact-form" action="https://api.web3forms.com/submit" method="POST" class="contact-form">
-            <input type="hidden" name="access_key" value="c7e76df5-9a40-437c-8f75-6bf77fdf9829">
-            <input type="checkbox" name="botcheck" class="hidden" style="display: none;">
-
-            <div class="form-group">
-              <label for="name">Name</label>
-              <input type="text" id="name" name="name" required placeholder="Your Name">
-            </div>
-
-            <div class="form-group">
-              <label for="email">Email</label>
-              <input type="email" id="email" name="email" required placeholder="your.email@example.com">
-            </div>
-
-            <div class="form-group">
-              <label for="subject">Subject</label>
-              <input type="text" id="subject" name="subject" required placeholder="Subject">
-            </div>
-
-            <div class="form-group">
-              <label for="message">Message</label>
-              <textarea id="message" name="message" required placeholder="Type your message here..."></textarea>
-            </div>
-
-            <button type="submit" class="primary btn" id="form-submit-btn">
-              <span>Send Message</span> <i data-lucide="send"></i>
-            </button>
-            <p class="form-response-time">
-              I usually respond within 24-48 hours.
-            </p>
-            <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
-          </form>
-        </div>
+          <div class="footer-bottom">
+            <p class="copyright">&copy; 2026 Hemanth Sai Charagundla. All rights reserved.</p>
+            <p class="footer-tech">Built with HTML &bull; CSS &bull; JavaScript</p>
+          </div>
+        </footer>
       </div>
-
-      <!-- Premium Footer -->
-      <footer class="premium-footer">
-        <div class="footer-top">
-          <div class="footer-brand">
-            <a href="#home" class="logo">HS<span>.</span></a>
-            <p class="footer-tagline">Engineering Intelligent Solutions for Real-World Problems.</p>
-          </div>
-          <div class="footer-links">
-            <a href="https://github.com/Hemanthsai456" target="_blank" aria-label="GitHub"><svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg></a>
-            <a href="https://www.linkedin.com/in/hemanthsai456" target="_blank" aria-label="LinkedIn"><svg class="ico" aria-hidden="true"><use href="#ico-linkedin"/></svg></a>
-            <a href="https://leetcode.com/u/Hemanthsai456/" target="_blank" aria-label="LeetCode">
-              <svg viewBox="0 0 24 24" fill="currentColor" class="footer-leetcode-icon">
-                <path
-                  d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.076-1.878l-2.898-2.898a1.407 1.407 0 0 0-1.99 0l-1.089 1.089a1.407 1.407 0 0 0 0 1.99l.956.956c.473.473.303 1.267-.282 1.547l-.022.01c-.13.06-.275.093-.429.093h-.002c-.347 0-.68-.138-.925-.383l-3.473-3.473a1.408 1.408 0 0 0-1.99 0l-3.238 3.238a1.407 1.407 0 0 0 0 1.99l5.068 5.068a1.407 1.407 0 0 0 1.99 0l7.265-7.266a1.407 1.407 0 0 0 0-1.99l-1.155-1.155c-.473-.473-1.267-.303-1.547.282l-.01.022c-.06.13-.093.275-.093.429v.002c0 .347.138.68.383.925l2.456 2.456a1.407 1.407 0 0 0 1.99 0l1.155-1.155a1.407 1.407 0 0 0 0-1.99l-6.19-6.19a1.407 1.407 0 0 0-.996-.413z" />
-              </svg>
-            </a>
-            <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hemanthsai.ch456@gmail.com" target="_blank"
-              rel="noopener noreferrer" aria-label="Email">
-              <svg class="ico" aria-hidden="true"><use href="#ico-envelope"/></svg>
-            </a>
-          </div>
-        </div>
-        <div class="footer-bottom">
-          <p class="copyright">&copy; 2026 Hemanth Sai Charagundla. All rights reserved.</p>
-          <p class="footer-tech">Built with HTML &bull; CSS &bull; JavaScript</p>
-        </div>
-      </footer>
-    </div>
-  </section>
+    </section>
   </main>
 
   <script defer src="assets/js/projects-data.js"></script>

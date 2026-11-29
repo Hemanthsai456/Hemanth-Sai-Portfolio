@@ -489,12 +489,6 @@ section {
   transition: background-color var(--transition-base);
 }
 
-/* Alternating Section Backgrounds */
-section.skills,
-section.experience {
-  background-color: var(--bg-secondary);
-}
-
 /* Section titles */
 section h2 {
   font-family: var(--font-display);
@@ -631,9 +625,9 @@ section.show {
 
 .gradient-text {
   background: linear-gradient(135deg,
-      #ef86ff 0%,
-      #b399ff 50%,
-      #2d30fd 100%);
+      #22d3ee 0%,
+      #3b82f6 50%,
+      #8b8cf6 100%);
   background-size: 200% auto;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
@@ -1748,10 +1742,10 @@ section.show {
   content: '';
   position: absolute;
   left: 7px;
-  top: 0;
+  top: 0px;
   bottom: 0;
   width: 2px;
-  background: linear-gradient(180deg, rgba(255, 255, 255, 0.06), rgba(158, 122, 255, 0.1) 50%, transparent);
+  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.06) 15%, rgba(158, 122, 255, 0.1) 50%, transparent);
   border-radius: 100px;
 }
 
@@ -1783,7 +1777,7 @@ section.show {
   inset: 4px;
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.3);
-  transition: background-color var(--transition-base), transform var(--transition-base);
+  transition: background-color var(--transition-base), transform var(--transition-base), box-shadow var(--transition-base);
 }
 
 .exp-content {
@@ -1795,11 +1789,12 @@ section.show {
 
 .exp-item:hover .exp-dot {
   border-color: var(--accent-purple);
-  box-shadow: 0 0 12px rgba(158, 122, 255, 0.4);
+  box-shadow: 0 0 14px rgba(158, 122, 255, 0.48), 0 0 22px rgba(158, 122, 255, 0.22);
 }
 
 .exp-item:hover .exp-dot::after {
   background: var(--accent-purple);
+  box-shadow: 0 0 6px rgba(158, 122, 255, 0.6);
   transform: scale(1.15);
 }
 
@@ -2451,40 +2446,184 @@ section.show {
 }
 
 /* ─── Reserve icon space before Lucide swaps <i> for <svg> (prevents hero layout shift) ─── */
-i[data-lucide] { display: block; flex: none; }
-.nav-resume i[data-lucide] { width: 14px; height: 14px; }
-.chip i[data-lucide] { width: 13px; height: 13px; }
-.btn i[data-lucide] { width: 15px; height: 15px; }
-.tech-item i[data-lucide] { width: 16px; height: 16px; }
+i[data-lucide] {
+  display: block;
+  flex: none;
+}
+
+.nav-resume i[data-lucide] {
+  width: 14px;
+  height: 14px;
+}
+
+.chip i[data-lucide] {
+  width: 13px;
+  height: 13px;
+}
+
+.btn i[data-lucide] {
+  width: 15px;
+  height: 15px;
+}
+
+.tech-item i[data-lucide] {
+  width: 16px;
+  height: 16px;
+}
+
 .skill-icon-container i[data-lucide],
 .project-icon-box i[data-lucide],
-.contact-info-grid p i[data-lucide] { width: 18px; height: 18px; }
+.contact-info-grid p i[data-lucide] {
+  width: 18px;
+  height: 18px;
+}
+
 .btn-icon i[data-lucide],
-.btn-text i[data-lucide] { width: 14px; height: 14px; }
-.view-all-projects-btn i[data-lucide] { width: 16px; height: 16px; }
+.btn-text i[data-lucide] {
+  width: 14px;
+  height: 14px;
+}
+
+.view-all-projects-btn i[data-lucide] {
+  width: 16px;
+  height: 16px;
+}
 
 /* ─── Inline SVG icons (replace Font Awesome); size follows font-size like the old glyphs ─── */
-.ico { display: inline-block; width: 1em; height: 1em; fill: currentColor; vertical-align: -0.125em; flex: none; }
+.ico {
+  display: inline-block;
+  width: 1em;
+  height: 1em;
+  fill: currentColor;
+  vertical-align: -0.125em;
+  flex: none;
+}
+
 .socials a svg.ico,
 .footer-links a svg.ico,
-.contact-info-grid p svg.ico { width: 1em; height: 1em; }
-.contact-info-grid p svg.ico { color: inherit; }
-.ico-spin { animation: ico-spin 2s linear infinite; }
-@keyframes ico-spin { to { transform: rotate(360deg); } }
+.contact-info-grid p svg.ico {
+  width: 1em;
+  height: 1em;
+}
+
+.contact-info-grid p svg.ico {
+  color: inherit;
+}
+
+.ico-spin {
+  animation: ico-spin 2s linear infinite;
+}
+
+@keyframes ico-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
 
 /* ─── Responsive fixes ─── */
 /* The decorative hero glow (900px wide) must not widen the page on phones and tablets;
    without this, mobile browsers lay the page out wider than the screen. */
-html { overflow-x: clip; }
+html {
+  overflow-x: clip;
+}
 
 /* Single-column layout (≤1024px): centre the hero and section headings */
 @media (max-width: 1024px) {
-  .hero-left { text-align: center; max-width: 680px; margin-inline: auto; }
-  .status-badge { margin-inline: auto; text-align: left; }
-  .hero-chips { justify-content: center; }
-  .buttons { justify-content: center; }
-  .socials { justify-content: center; }
+  .hero-left {
+    text-align: center;
+    max-width: 680px;
+    margin-inline: auto;
+  }
+
+  .status-badge {
+    margin-inline: auto;
+    text-align: left;
+  }
+
+  .hero-chips {
+    justify-content: center;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+
+  .socials {
+    justify-content: center;
+  }
+
   .eyebrow,
   section h2,
-  .section-description { text-align: center; }
+  .section-description {
+    text-align: center;
+  }
+}
+
+/* ─── Experience timeline: the line lights up to the hovered card's dot ─── */
+.exp-item::before {
+  content: '';
+  position: absolute;
+  left: -33px;
+  top: 14px;
+  bottom: -62px;
+  width: 2px;
+  border-radius: 100px;
+  background: linear-gradient(180deg, var(--accent-purple), var(--accent-blue));
+  box-shadow: 0 0 10px rgba(0, 242, 254, 0.45);
+  opacity: 0;
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: opacity 0.35s ease, transform 0.45s ease;
+  pointer-events: none;
+}
+
+.exp-item:last-child::before {
+  display: none;
+}
+
+/* an item's segment lights when any later item is hovered, so the line fills from the top down to that dot */
+.exp-item:has(~ .exp-item:hover)::before {
+  opacity: 1;
+  transform: scaleY(1);
+}
+
+/* earlier dots along the active path stay warmly illuminated */
+.exp-item:has(~ .exp-item:hover) .exp-dot {
+  border-color: rgba(158, 122, 255, 0.7);
+  box-shadow: 0 0 10px rgba(158, 122, 255, 0.35);
+}
+
+.exp-item:has(~ .exp-item:hover) .exp-dot::after {
+  background: rgba(158, 122, 255, 0.85);
+  box-shadow: 0 0 4px rgba(158, 122, 255, 0.45);
+  transform: scale(1.08);
+}
+
+/* Top bar from above the timeline fills down to the first dot */
+.timeline::after {
+  content: '';
+  position: absolute;
+  left: 7px;
+  top: 0px;
+  width: 2px;
+  height: 20px;
+  border-radius: 100px;
+  background: linear-gradient(180deg, var(--accent-purple), var(--accent-blue));
+  box-shadow: 0 0 10px rgba(0, 242, 254, 0.45);
+  opacity: 0;
+  transform: scaleY(0);
+  transform-origin: top;
+  transition: opacity 0.35s ease, transform 0.45s ease;
+  pointer-events: none;
+}
+
+.timeline:has(.exp-item:hover)::after {
+  opacity: 1;
+  transform: scaleY(1);
+}
+
+@media (max-width: 640px) {
+  .exp-item::before {
+    left: -23px;
+  }
 }

@@ -317,6 +317,18 @@
   flex-wrap: wrap;
 }
 
+/* Link buttons: same pill style as the homepage project cards */
+.archive-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: var(--font-body);
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 8px 18px;
+  border-radius: 100px;
+}
+
 /* btn-live - slightly accented */
 .btn-live {
   color: var(--accent-purple) !important;
