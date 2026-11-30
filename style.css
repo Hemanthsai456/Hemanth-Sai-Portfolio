@@ -2645,11 +2645,6 @@ html {
 
 .timeline:has(.exp-item:hover)::after {
   opacity: 1;
-  transform: scaleY(1);
-}
-
-.timeline:has(.exp-item:hover)::after {
-  opacity: 1;
 }
 
 @media (max-width: 640px) {
@@ -2657,4 +2652,23 @@ html {
   .exp-item::after {
     left: -23px;
   }
+}
+
+/* ─── Desktop hero: tighter vertical rhythm so the social icons fit in the first view on laptops (≥1025px only) ─── */
+@media (min-width: 1025px) {
+  .hero { padding-top: calc(var(--nav-height) + 24px) !important; }
+  .status-badge { margin-bottom: 14px; }
+  .hero h1 {
+    font-size: clamp(3.2rem, 6.6vw, 4.9rem);
+    line-height: 1;
+    margin-bottom: 6px;
+  }
+  .hero-subtitle {
+    font-size: clamp(1.3rem, 2.8vw, 1.7rem);
+    margin-bottom: 4px;
+  }
+  .subtitle { margin-bottom: 12px; }
+  .hero-desc { line-height: 1.65; margin-bottom: 16px; }
+  .hero-chips { margin-bottom: 18px; }
+  .buttons { margin-bottom: 18px; }
 }

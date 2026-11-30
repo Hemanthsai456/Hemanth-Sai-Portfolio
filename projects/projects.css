@@ -193,7 +193,7 @@
   font-family: var(--font-mono);
   font-size: 0.72rem;
   font-weight: 600;
-  color: rgba(0, 242, 254, 0.35);
+  color: rgba(0, 242, 254, 0.55);
   letter-spacing: 0.08em;
   transition: color var(--transition-base);
   padding-top: 36px;
@@ -270,7 +270,7 @@
 }
 
 .badge-blue {
-  color: var(--accent-blue);
+  color: #3b82f6;
   background: var(--accent-blue-dim);
   border: 1px solid rgba(0, 95, 255, 0.15);
 }

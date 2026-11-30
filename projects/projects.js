@@ -92,10 +92,15 @@
   const isReducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   const viewportHeight = window.innerHeight;
 
-  document.querySelectorAll(".archive-card").forEach(card => {
+  // Read every card's position first, then write styles, so the browser lays the page out once
+  // instead of once per card (forced reflow).
+  const archiveCards = Array.from(document.querySelectorAll(".archive-card"));
+  const belowFold = archiveCards.map(card => card.getBoundingClientRect().top >= viewportHeight);
+
+  archiveCards.forEach((card, i) => {
     // Only prepare scroll-reveal for cards that start below the initial viewport.
     // Above-the-fold cards remain visible immediately to eliminate layout shift (CLS).
-    if (!isReducedMotion && card.getBoundingClientRect().top >= viewportHeight) {
+    if (!isReducedMotion && belowFold[i]) {
       card.style.opacity = '0';
       card.style.transform = 'translateY(24px)';
       card.style.transition = 'opacity 0.6s cubic-bezier(0.16, 1, 0.3, 1), transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)';
@@ -106,7 +111,7 @@
 
 
 // ================= PARTICLES (Space Theme) =================
-tsParticles.load("particles", {
+const startParticles = () => tsParticles.load("particles", {
   fpsLimit: 60,
   particles: {
     number: { value: 120, density: { enable: true, area: 1000 } },
@@ -154,6 +159,15 @@ tsParticles.load("particles", {
   },
   detectRetina: true
 });
+
+// Start particles once the browser is idle; skip for reduced-motion users
+if (!window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+  if ("requestIdleCallback" in window) {
+    requestIdleCallback(startParticles, { timeout: 2000 });
+  } else {
+    setTimeout(startParticles, 200);
+  }
+}
 
 
 

@@ -62,10 +62,10 @@
   <!-- Fonts are self-hosted (see @font-face in style.css); preload the two used above the fold -->
   <link rel="preload" href="../assets/fonts/manrope-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="preload" href="../assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
-  <script src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"
+  <script defer src="https://unpkg.com/lucide@1.70.0/dist/umd/lucide.min.js"
     integrity="sha384-64z4N640tVzhAicQVGzxE/48VNN9yS53U5kv9UH8ca7xGU4KSJ9zz8nD4C2BEerP"
     crossorigin="anonymous"></script>
-  <script src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"
+  <script defer src="https://cdn.jsdelivr.net/npm/tsparticles@2.12.0/tsparticles.bundle.min.js"
     integrity="sha384-gZSNMuUgSbqcltOBBRNXCH+szg+2C69ISFyCk2w+xsZc0iFU+bIVPfYPmLwLtNzz"
     crossorigin="anonymous"></script>
   <!-- PRE-RENDERED-ARCHIVE-JSONLD-START -->
@@ -924,7 +924,7 @@
                 d="M13.483 0a1.374 1.374 0 0 0-.961.438L7.116 6.226l-3.854 4.126a5.266 5.266 0 0 0-1.209 2.104 5.35 5.35 0 0 0-.125.513 5.527 5.527 0 0 0 .062 2.362 5.83 5.83 0 0 0 .349 1.017 5.938 5.938 0 0 0 1.271 1.818l4.277 4.193.039.038c2.248 2.165 5.852 2.133 8.063-.074l2.396-2.392c.54-.54.54-1.414.076-1.878l-2.898-2.898a1.407 1.407 0 0 0-1.99 0l-1.089 1.089a1.407 1.407 0 0 0 0 1.99l.956.956c.473.473.303 1.267-.282 1.547l-.022.01c-.13.06-.275.093-.429.093h-.002c-.347 0-.68-.138-.925-.383l-3.473-3.473a1.408 1.408 0 0 0-1.99 0l-3.238 3.238a1.407 1.407 0 0 0 0 1.99l5.068 5.068a1.407 1.407 0 0 0 1.99 0l7.265-7.266a1.407 1.407 0 0 0 0-1.99l-1.155-1.155c-.473-.473-1.267-.303-1.547.282l-.01.022c-.06.13-.093.275-.093.429v.002c0 .347.138.68.383.925l2.456 2.456a1.407 1.407 0 0 0 1.99 0l1.155-1.155a1.407 1.407 0 0 0 0-1.99l-6.19-6.19a1.407 1.407 0 0 0-.996-.413z" />
             </svg></a>
           <a href="https://mail.google.com/mail/?view=cm&fs=1&to=hemanthsai.ch456@gmail.com" target="_blank"
-            rel="noopener noreferrer">
+            rel="noopener noreferrer" aria-label="Email">
             <svg class="ico" aria-hidden="true">
               <use href="#ico-envelope" />
             </svg>
@@ -938,12 +938,9 @@
     </div>
   </footer>
 
-  <script src="../assets/js/projects-data.js"></script>
-  <script src="projects.js"></script>
-  <script>
-    lucide.createIcons();
-  </script>
-  <script src="../scroll-progress/goku.js"></script>
+  <script defer src="../assets/js/projects-data.js"></script>
+  <script defer src="projects.js"></script>
+  <script defer src="../scroll-progress/goku.js"></script>
 </body>
 
 </html>
