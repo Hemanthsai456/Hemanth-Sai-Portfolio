@@ -7,17 +7,13 @@
 /* ─── Root defaults ───────────────────────────────────────────── */
 #kh-bar {
   /* Scroll-driven state - set by JS */
-  --kh-t: 0;
   --kh-charge: 0;
   /* 0→1 during 0–40% scroll      */
-  --kh-fire: 0;
-  /* 0→1 during 35–100% scroll     */
   --kh-aura-opacity: 0;
   --kh-aura-streak-opacity: 0;
   --kh-sphere-opacity: 0;
   --kh-beam-opacity: 0;
   --kh-beam-width: 0%;
-  --kh-impact-opacity: 0;
   --kh-goku-opacity: 0;
 
   /* Layout */
@@ -242,10 +238,6 @@
 
 #kh-goku-wrap::marker {
   display: none;
-}
-
-#kh-goku-wrap {
-  --ki-alpha: var(--kh-aura-streak-opacity);
 }
 
 @keyframes kh-shimmer {

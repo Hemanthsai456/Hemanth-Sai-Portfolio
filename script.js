@@ -27,7 +27,6 @@
 
       // Build link elements
       const linkEls = fd.links.map(link => {
-        const isSvgIcon = link.icon === "github" || link.icon === "external-link" || link.icon === "arrow-up-right";
         const iconHtml = link.icon === "github"
           ? '<svg class="ico" aria-hidden="true"><use href="#ico-github"/></svg>'
           : `<i data-lucide="${link.icon}"></i>`;
@@ -221,22 +220,6 @@ function typeEffect() {
 
 typeEffect();
 
-// ================= SKILL BAR ANIMATION =================
-const bars = document.querySelectorAll(".bar span");
-
-const barObserver = new IntersectionObserver(entries => {
-  entries.forEach(entry => {
-    if (entry.isIntersecting) {
-      entry.target.style.width = entry.target.dataset.width;
-    }
-  });
-});
-
-bars.forEach(bar => {
-  bar.style.width = "0";
-  barObserver.observe(bar);
-});
-
 // ================= MOUSE-FOLLOW GLOW =================
 (function initMouseGlow() {
   // Skip on touch-primary devices (no mousemove, no value, just overhead)
@@ -368,7 +351,7 @@ const cardObserver = new IntersectionObserver(entries => {
   entries.forEach((entry, i) => {
     if (entry.isIntersecting) {
       // Add a small stagger delay per card/item
-      const cards = entry.target.querySelectorAll('.glass-card, .project-card, .skill-card, .proof-item, .about-highlight-item');
+      const cards = entry.target.querySelectorAll('.project-card, .skill-card, .proof-item');
       cards.forEach((card, index) => {
         card.style.opacity = '0';
         card.style.transform = 'translateY(20px)';
@@ -383,7 +366,7 @@ const cardObserver = new IntersectionObserver(entries => {
   });
 }, { threshold: 0.1 });
 
-document.querySelectorAll('.hero-proof-strip, .about-highlights-stack, .project-grid, .skill-grid').forEach(container => {
+document.querySelectorAll('.hero-proof-strip, .project-grid, .skill-grid').forEach(container => {
   cardObserver.observe(container);
 });
 

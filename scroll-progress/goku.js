@@ -20,10 +20,6 @@
   const goku = document.getElementById('kh-goku');
   const impact = document.getElementById('kh-impact');
 
-  // Debug overlay (optional - present in demo, absent in production)
-  const debugT = document.getElementById('kh-debug-t');
-  const debugPhase = document.getElementById('kh-debug-phase');
-
   if (!bar) return; // guard: nothing to attach to
 
   // ─── Utility ─────────────────────────────────────────────────
@@ -65,7 +61,7 @@
    * Avoids querying geometric properties (scrollHeight) at boot when at the top.
    */
   function readScrollT() {
-    const scrollTop = window.scrollY ?? document.documentElement.scrollTop;
+    const scrollTop = window.scrollY || window.pageYOffset || 0;
     if (scrollTop <= 0) return 0;
     if (!cachedMaxScroll) updateMaxScroll();
     return clamp(scrollTop / cachedMaxScroll, 0, 1);
@@ -147,18 +143,6 @@
       atMax = false;
       if (impact) impact.classList.remove('kh-impact-active');
     }
-
-    // ── Debug overlay ─────────────────────────────────────────
-    if (debugT) {
-      debugT.textContent = (t * 100).toFixed(1) + '%';
-    }
-    if (debugPhase) {
-      if (t < 0.01) debugPhase.textContent = 'idle';
-      else if (t < 0.35) debugPhase.textContent = 'charging';
-      else if (t < 0.45) debugPhase.textContent = 'transition';
-      else if (t < 0.98) debugPhase.textContent = 'firing';
-      else debugPhase.textContent = 'IMPACT';
-    }
   }
 
   // ─── Animation loop ──────────────────────────────────────────
@@ -213,16 +197,24 @@
     requestTick();
   }, { passive: true });
 
-  // Recalculate maxScroll after images and deferred assets finish loading
+  // Recalculate maxScroll after images and deferred assets finish loading (deferred to avoid layout reflow during load)
   window.addEventListener('load', function onLoad() {
-    updateMaxScroll();
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(updateMaxScroll, { timeout: 1500 });
+    } else {
+      setTimeout(updateMaxScroll, 400);
+    }
   }, { passive: true });
 
   // ─── Boot ────────────────────────────────────────────────────
-  // Seed from current position (handles refreshed-mid-page case)
-  rawT = readScrollT();
-  smoothT = rawT;
-
-  tick(); // render the initial state (keeps looping only if it needs to catch up)
+  // Only measure and tick at boot if already scrolled down (e.g. refreshed mid-page).
+  // At the top (window.scrollY === 0), CSS defaults already set all --kh-* variables to 0,
+  // which avoids forced reflow / layout queries during initial page render.
+  const bootScroll = window.scrollY || window.pageYOffset || 0;
+  if (bootScroll > 0) {
+    rawT = readScrollT();
+    smoothT = rawT;
+    tick();
+  }
 
 })();

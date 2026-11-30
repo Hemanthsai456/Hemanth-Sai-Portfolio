@@ -19,14 +19,26 @@
   </script>
   <script defer src="/_vercel/insights/script.js"></script>
 
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-PFG4CJ9YC3"></script>
+  <!-- Google tag (gtag.js) - loaded on idle to eliminate main-thread blocking on mobile -->
   <script>
     window.dataLayer = window.dataLayer || [];
     function gtag() { dataLayer.push(arguments); }
     gtag('js', new Date());
-
     gtag('config', 'G-PFG4CJ9YC3');
+
+    function loadGtag() {
+      if (window._gtagLoaded) return;
+      window._gtagLoaded = true;
+      var s = document.createElement('script');
+      s.async = true;
+      s.src = 'https://www.googletagmanager.com/gtag/js?id=G-PFG4CJ9YC3';
+      document.head.appendChild(s);
+    }
+    if ('requestIdleCallback' in window) {
+      requestIdleCallback(loadGtag, { timeout: 2500 });
+    } else {
+      window.addEventListener('load', function () { setTimeout(loadGtag, 1000); });
+    }
   </script>
 
   <!-- Favicon -->
@@ -146,6 +158,9 @@
     <symbol id="ico-linkedin" viewBox="0 0 448 512">
       <path
         d="M416 32H31.9C14.3 32 0 46.5 0 64.3v383.4C0 465.5 14.3 480 31.9 480H416c17.6 0 32-14.5 32-32.3V64.3c0-17.8-14.4-32.3-32-32.3zM135.4 416H69V202.2h66.5V416zm-33.2-243c-21.3 0-38.5-17.3-38.5-38.5S80.9 96 102.2 96c21.2 0 38.5 17.3 38.5 38.5 0 21.3-17.2 38.5-38.5 38.5zm282.1 243h-66.4V312c0-24.8-.5-56.7-34.5-56.7-34.6 0-39.9 27-39.9 54.9V416h-66.4V202.2h63.7v29.2h.9c8.9-16.8 30.6-34.5 62.9-34.5 67.2 0 79.7 44.3 79.7 101.9V416z" />
+    </symbol>
+    <symbol id="ico-spinner" viewBox="0 0 24 24">
+      <path d="M12 2a10 10 0 1 0 10 10h-3a7 7 0 1 1-7-7V2z" />
     </symbol>
     <symbol id="ico-envelope" viewBox="0 0 512 512">
       <path
