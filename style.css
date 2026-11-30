@@ -1,3 +1,29 @@
+/* Self-hosted fonts (latin subset): Manrope (display), Plus Jakarta Sans (body), JetBrains Mono (data/labels) */
+@font-face {
+  font-family: 'Manrope';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/manrope-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'Plus Jakarta Sans';
+  font-style: normal;
+  font-weight: 200 800;
+  font-display: swap;
+  src: url('assets/fonts/plus-jakarta-sans-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+@font-face {
+  font-family: 'JetBrains Mono';
+  font-style: normal;
+  font-weight: 100 800;
+  font-display: swap;
+  src: url('assets/fonts/jetbrains-mono-latin-wght-normal.woff2') format('woff2');
+  unicode-range: U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD;
+}
+
 /* ═══════════════════════════════════════════════════
    DESIGN SYSTEM - Premium AI Engineer Portfolio
    Inspired by: Apple × Linear × Vercel × Framer
@@ -48,9 +74,9 @@
   --glass-blur: 24px;
 
   /* Typography */
-  --font-display: 'Space Grotesk', 'Geist', sans-serif;
-  --font-body: 'Inter', 'Geist', sans-serif;
-  --font-mono: 'IBM Plex Mono', monospace;
+  --font-display: 'Manrope', system-ui, sans-serif;
+  --font-body: 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
 
   /* Spacing & Layout */
   --section-padding: clamp(72px, 8vw, 100px) 0;
@@ -1742,7 +1768,7 @@ section.show {
   content: '';
   position: absolute;
   left: 7px;
-  top: 0px;
+  top: 0;
   bottom: 0;
   width: 2px;
   background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.06) 15%, rgba(158, 122, 255, 0.1) 50%, transparent);
@@ -2604,7 +2630,7 @@ html {
   content: '';
   position: absolute;
   left: 7px;
-  top: 0px;
+  top: 0;
   width: 2px;
   height: 20px;
   border-radius: 100px;
@@ -2622,8 +2648,13 @@ html {
   transform: scaleY(1);
 }
 
+.timeline:has(.exp-item:hover)::after {
+  opacity: 1;
+}
+
 @media (max-width: 640px) {
-  .exp-item::before {
+  .exp-item::before,
+  .exp-item::after {
     left: -23px;
   }
 }
