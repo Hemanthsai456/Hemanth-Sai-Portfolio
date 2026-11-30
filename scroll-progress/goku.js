@@ -50,17 +50,25 @@
   let rafId = null;
 
   // ─── Scroll measurement ──────────────────────────────────────
-  /**
-   * Returns true scroll progress 0–1.
-   * Works correctly whether scroll is on <html>, <body>, or both.
-   */
-  function readScrollT() {
-    const scrollTop = window.scrollY ?? document.documentElement.scrollTop;
-    const maxScroll = Math.max(
+  let cachedMaxScroll = 0;
+
+  function updateMaxScroll() {
+    cachedMaxScroll = Math.max(
       1,
       document.documentElement.scrollHeight - window.innerHeight
     );
-    return clamp(scrollTop / maxScroll, 0, 1);
+  }
+
+  /**
+   * Returns true scroll progress 0–1.
+   * Works correctly whether scroll is on <html>, <body>, or both.
+   * Avoids querying geometric properties (scrollHeight) at boot when at the top.
+   */
+  function readScrollT() {
+    const scrollTop = window.scrollY ?? document.documentElement.scrollTop;
+    if (scrollTop <= 0) return 0;
+    if (!cachedMaxScroll) updateMaxScroll();
+    return clamp(scrollTop / cachedMaxScroll, 0, 1);
   }
 
   // ─── CSS variable setter ──────────────────────────────────────
@@ -200,8 +208,14 @@
 
   // Handle resize (document height may change)
   window.addEventListener('resize', function onResize() {
+    updateMaxScroll();
     rawT = readScrollT();
     requestTick();
+  }, { passive: true });
+
+  // Recalculate maxScroll after images and deferred assets finish loading
+  window.addEventListener('load', function onLoad() {
+    updateMaxScroll();
   }, { passive: true });
 
   // ─── Boot ────────────────────────────────────────────────────

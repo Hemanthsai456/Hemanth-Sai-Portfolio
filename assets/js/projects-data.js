@@ -100,14 +100,14 @@ const PROJECTS = [
           href: "https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform",
           cls: "btn-icon",
           icon: "github",
-          ariaLabel: "GitHub"
+          ariaLabel: "GitHub repository for SPARCS Healthcare & BI Platform"
         },
         {
           label: "Case Study",
           href: "https://github.com/Hemanthsai456/sparcs-healthcare-bi-platform/tree/main/DOCS",
           cls: "btn-text",
           icon: "arrow-up-right",
-          ariaLabel: "Case Study"
+          ariaLabel: "Case Study for SPARCS Healthcare & BI Platform"
         },
       ],
     },
@@ -185,21 +185,21 @@ const PROJECTS = [
           href: "https://github.com/Hemanthsai456/Medical-Inventory-Forecasting-Decision-Support-System",
           cls: "btn-icon",
           icon: "github",
-          ariaLabel: "GitHub"
+          ariaLabel: "GitHub repository for Medical Inventory Forecasting"
         },
         {
           label: "Live Demo",
           href: "https://hemanthsai-medical-inventory-decision-support.streamlit.app/",
           cls: "btn-icon",
           icon: "external-link",
-          ariaLabel: "Live Demo"
+          ariaLabel: "Live Demo for Medical Inventory Forecasting"
         },
         {
           label: "Case Study",
           href: "https://github.com/Hemanthsai456/Medical-Inventory-Forecasting-Decision-Support-System/tree/main/documentation",
           cls: "btn-text",
           icon: "arrow-up-right",
-          ariaLabel: "Case Study"
+          ariaLabel: "Case Study for Medical Inventory Forecasting"
         },
       ],
     },
@@ -268,14 +268,14 @@ const PROJECTS = [
             "https://github.com/Hemanthsai456/Multimodal-Cold-Start-Movie-Recommender",
           cls: "btn-icon",
           icon: "github",
-          ariaLabel: "GitHub",
+          ariaLabel: "GitHub repository for Multimodal Cold-Start Movie Recommender",
         },
         {
           label: "Live Demo",
           href: "https://hemanth-cold-start-user-based-movie-recommendation.streamlit.app/",
           cls: "btn-icon",
           icon: "external-link",
-          ariaLabel: "Live Demo"
+          ariaLabel: "Live Demo for Multimodal Cold-Start Movie Recommender"
         },
       ],
     },
@@ -340,14 +340,14 @@ const PROJECTS = [
           href: "https://github.com/Hemanthsai456/NIDHI",
           cls: "btn-icon",
           icon: "github",
-          ariaLabel: "GitHub"
+          ariaLabel: "GitHub repository for NIDHI"
         },
         {
           label: "Live Demo",
           href: "https://nidhiapp.vercel.app",
           cls: "btn-icon",
           icon: "external-link",
-          ariaLabel: "Live Demo"
+          ariaLabel: "Live Demo for NIDHI"
         },
       ],
     },
@@ -415,14 +415,14 @@ const PROJECTS = [
           href: "https://github.com/Hemanthsai456/Human-Decision-Intelligence",
           cls: "btn-icon",
           icon: "github",
-          ariaLabel: "GitHub",
+          ariaLabel: "GitHub repository for Human Decision Intelligence",
         },
         {
           label: "Case Study",
           href: "https://github.com/Hemanthsai456/Human-Decision-Intelligence/tree/main/reports",
           cls: "btn-text",
           icon: "arrow-up-right",
-          ariaLabel: "Case Study"
+          ariaLabel: "Case Study for Human Decision Intelligence"
         },
       ],
     },
@@ -485,7 +485,7 @@ const PROJECTS = [
           href: "https://github.com/Hemanthsai456/Data-Center-Resource-Analytics",
           cls: "btn-icon",
           icon: "github",
-          ariaLabel: "GitHub"
+          ariaLabel: "GitHub repository for Data Center Resource Analytics"
         },
       ],
     },
