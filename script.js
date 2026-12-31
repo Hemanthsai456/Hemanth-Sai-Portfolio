@@ -168,11 +168,73 @@ if (document.fonts && document.fonts.ready) {
   document.fonts.ready.then(invalidateSectionMetrics);
 }
 
+// ================= EXPERIENCE TIMELINE SCROLL ROD =================
+(function initExperienceTimeline() {
+  const timeline = document.querySelector(".timeline");
+  if (!timeline) return;
+
+  const dots = Array.from(timeline.querySelectorAll(".exp-dot"));
+  let metrics = null;
+  let ticking = false;
+  let lastProgress = -1;
+
+  function measureTimeline() {
+    const rect = timeline.getBoundingClientRect();
+    const scrollTop = window.scrollY || window.pageYOffset || 0;
+    const railOffset = window.innerWidth <= 640 ? 12 : 14;
+    const railTop = rect.top + scrollTop + railOffset;
+    const railHeight = Math.max(1, rect.height - railOffset);
+    const dotOffsets = dots.map(dot => {
+      const dRect = dot.getBoundingClientRect();
+      return (dRect.top + scrollTop + dRect.height / 2) - railTop;
+    });
+    metrics = { railTop, railHeight, dotOffsets };
+  }
+
+  function updateTimeline() {
+    ticking = false;
+    if (!metrics) measureTimeline();
+
+    const scrollTop = window.scrollY || window.pageYOffset || 0;
+    const viewportAnchor = scrollTop + window.innerHeight * 0.58;
+    const filledPx = Math.max(0, Math.min(metrics.railHeight, viewportAnchor - metrics.railTop));
+    const progress = filledPx / metrics.railHeight;
+
+    if (Math.abs(progress - lastProgress) > 0.0005) {
+      lastProgress = progress;
+      timeline.style.setProperty("--exp-progress", progress.toFixed(4));
+    }
+
+    dots.forEach((dot, idx) => {
+      dot.classList.toggle("is-active", filledPx > 2 && filledPx >= metrics.dotOffsets[idx] - 2);
+    });
+  }
+
+  function invalidate() {
+    metrics = null;
+    lastProgress = -1;
+  }
+
+  window.addEventListener("scroll", () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(updateTimeline);
+    }
+  }, { passive: true });
+
+  window.addEventListener("resize", invalidate, { passive: true });
+  window.addEventListener("load", invalidate, { passive: true });
+  if (document.fonts && document.fonts.ready) {
+    document.fonts.ready.then(invalidate);
+  }
+})();
+
 // ================= SCROLL REVEAL =================
 const observer = new IntersectionObserver(entries => {
   entries.forEach(entry => {
     if (entry.isIntersecting) {
       entry.target.classList.add("show");
+      observer.unobserve(entry.target);
     }
   });
 }, { threshold: 0.08 });
@@ -329,7 +391,7 @@ window.addEventListener("scroll", () => {
   } else {
     navbar.classList.remove("scrolled");
   }
-});
+}, { passive: true });
 
 if (navToggle) {
   navToggle.addEventListener("click", () => {
@@ -350,6 +412,7 @@ if (navToggle) {
 const cardObserver = new IntersectionObserver(entries => {
   entries.forEach((entry, i) => {
     if (entry.isIntersecting) {
+      cardObserver.unobserve(entry.target);
       // Add a small stagger delay per card/item
       const cards = entry.target.querySelectorAll('.project-card, .skill-card, .proof-item');
       cards.forEach((card, index) => {

@@ -40,7 +40,7 @@
                   </a>`);
       }
       if (project.live) {
-        const liveLabel = project.liveLabel || "Live Demo";
+        const liveLabel = project.liveLabel || "Live";
         links.push(`<a href="${project.live}" target="_blank" class="btn-icon btn-live" id="live-${project.id}" aria-label="${liveLabel} for ${project.title.replace(/&amp;/g, '&').replace(/<[^>]+>/g, '')}">
                     <i data-lucide="external-link"></i> ${liveLabel}
                   </a>`);

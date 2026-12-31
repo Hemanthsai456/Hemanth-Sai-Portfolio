@@ -132,7 +132,7 @@ body {
   color: var(--text-secondary);
   line-height: 1.8;
   letter-spacing: -0.01em;
-  overflow-x: hidden;
+  overflow-x: clip;
   position: relative;
 }
 
@@ -1627,10 +1627,10 @@ section.show {
   content: '';
   position: absolute;
   left: 7px;
-  top: 0;
+  top: 14px;
   bottom: 0;
   width: 2px;
-  background: linear-gradient(180deg, transparent, rgba(255, 255, 255, 0.06) 15%, rgba(158, 122, 255, 0.1) 50%, transparent);
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.12) 0%, rgba(158, 122, 255, 0.18) 80%, transparent 100%);
   border-radius: 100px;
 }
 
@@ -1672,12 +1672,14 @@ section.show {
   padding: 28px;
 }
 
-.exp-item:hover .exp-dot {
+.exp-item:hover .exp-dot,
+.exp-dot.is-active {
   border-color: var(--accent-purple);
   box-shadow: 0 0 14px rgba(158, 122, 255, 0.48), 0 0 22px rgba(158, 122, 255, 0.22);
 }
 
-.exp-item:hover .exp-dot::after {
+.exp-item:hover .exp-dot::after,
+.exp-dot.is-active::after {
   background: var(--accent-purple);
   box-shadow: 0 0 6px rgba(158, 122, 255, 0.6);
   transform: scale(1.15);
@@ -2433,72 +2435,28 @@ html {
   }
 }
 
-/* ─── Experience timeline: the line lights up to the hovered card's dot ─── */
-.exp-item::before {
-  content: '';
-  position: absolute;
-  left: -33px;
-  top: 14px;
-  bottom: -62px;
-  width: 2px;
-  border-radius: 100px;
-  background: linear-gradient(180deg, var(--accent-purple), var(--accent-blue));
-  box-shadow: 0 0 10px rgba(0, 242, 254, 0.45);
-  opacity: 0;
-  transform: scaleY(0);
-  transform-origin: top;
-  transition: opacity 0.35s ease, transform 0.45s ease;
-  pointer-events: none;
-}
-
-.exp-item:last-child::before {
-  display: none;
-}
-
-/* an item's segment lights when any later item is hovered, so the line fills from the top down to that dot */
-.exp-item:has(~ .exp-item:hover)::before {
-  opacity: 1;
-  transform: scaleY(1);
-}
-
-/* earlier dots along the active path stay warmly illuminated */
-.exp-item:has(~ .exp-item:hover) .exp-dot {
-  border-color: rgba(158, 122, 255, 0.7);
-  box-shadow: 0 0 10px rgba(158, 122, 255, 0.35);
-}
-
-.exp-item:has(~ .exp-item:hover) .exp-dot::after {
-  background: rgba(158, 122, 255, 0.85);
-  box-shadow: 0 0 4px rgba(158, 122, 255, 0.45);
-  transform: scale(1.08);
-}
-
-/* Top bar from above the timeline fills down to the first dot */
+/* ─── Experience timeline: scroll-driven point-to-point progress rod ─── */
 .timeline::after {
   content: '';
   position: absolute;
   left: 7px;
-  top: 0;
+  top: 14px;
+  bottom: 0;
   width: 2px;
-  height: 20px;
   border-radius: 100px;
   background: linear-gradient(180deg, var(--accent-purple), var(--accent-blue));
   box-shadow: 0 0 10px rgba(0, 242, 254, 0.45);
-  opacity: 0;
-  transform: scaleY(0);
+  transform: scaleY(var(--exp-progress, 0));
   transform-origin: top;
-  transition: opacity 0.35s ease, transform 0.45s ease;
+  will-change: transform;
   pointer-events: none;
 }
 
-.timeline:has(.exp-item:hover)::after {
-  opacity: 1;
-}
-
 @media (max-width: 640px) {
-  .exp-item::before,
-  .exp-item::after {
-    left: -23px;
+  .timeline::before,
+  .timeline::after {
+    left: 5px;
+    top: 12px;
   }
 }
 

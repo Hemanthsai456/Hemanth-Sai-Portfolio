@@ -29,7 +29,7 @@
  *  description   – plain-text short description for the archive card
  *  github        – GitHub URL (null if none)
  *  live          – Live/demo URL (null if none)
- *  liveLabel     – button label override (default: "Live Demo")
+ *  liveLabel     – button label override (default: "Live")
  *
  *  published     – only true items are rendered on either page
  *
@@ -188,11 +188,11 @@ const PROJECTS = [
           ariaLabel: "GitHub repository for Medical Inventory Forecasting"
         },
         {
-          label: "Live Demo",
+          label: "Live",
           href: "https://hemanthsai-medical-inventory-decision-support.streamlit.app/",
           cls: "btn-icon",
           icon: "external-link",
-          ariaLabel: "Live Demo for Medical Inventory Forecasting"
+          ariaLabel: "Live for Medical Inventory Forecasting"
         },
         {
           label: "Case Study",
@@ -211,7 +211,7 @@ const PROJECTS = [
       "https://github.com/Hemanthsai456/Medical-Inventory-Forecasting-Decision-Support-System",
     live:
       "https://hemanthsai-medical-inventory-decision-support.streamlit.app/",
-    liveLabel: "Live Demo",
+    liveLabel: "Live",
     published: true,
   },
 
@@ -271,11 +271,11 @@ const PROJECTS = [
           ariaLabel: "GitHub repository for Multimodal Cold-Start Movie Recommender",
         },
         {
-          label: "Live Demo",
+          label: "Live",
           href: "https://hemanth-cold-start-user-based-movie-recommendation.streamlit.app/",
           cls: "btn-icon",
           icon: "external-link",
-          ariaLabel: "Live Demo for Multimodal Cold-Start Movie Recommender"
+          ariaLabel: "Live for Multimodal Cold-Start Movie Recommender"
         },
       ],
     },
@@ -286,7 +286,7 @@ const PROJECTS = [
       "https://github.com/Hemanthsai456/Multimodal-Cold-Start-Movie-Recommender",
     live:
       "https://hemanth-cold-start-user-based-movie-recommendation.streamlit.app/",
-    liveLabel: "Live Demo",
+    liveLabel: "Live",
     published: true,
   },
 
@@ -343,11 +343,11 @@ const PROJECTS = [
           ariaLabel: "GitHub repository for NIDHI"
         },
         {
-          label: "Live Demo",
+          label: "Live",
           href: "https://nidhiapp.vercel.app",
           cls: "btn-icon",
           icon: "external-link",
-          ariaLabel: "Live Demo for NIDHI"
+          ariaLabel: "Live for NIDHI"
         },
       ],
     },
@@ -358,7 +358,7 @@ const PROJECTS = [
       "https://github.com/Hemanthsai456/NIDHI",
     live:
       "https://nidhiapp.vercel.app",
-    liveLabel: "Live Demo",
+    liveLabel: "Live",
     published: true,
   },
 
@@ -523,14 +523,14 @@ const PROJECTS = [
     featured: false,
     featuredOrder: null,
     featuredData: null,
-    projectOrder: 8,
+    projectOrder: 10,
     description:
       "End-to-end analytics project on anime and manga data: exploratory analysis, interactive Plotly and Power BI dashboards, and a hybrid recommender that combines TF-IDF content similarity, cosine similarity, IMDb-weighted ratings and popularity, with an explainability module. Delivered as a multi-page Streamlit app.",
     github:
       "https://github.com/Hemanthsai456/Anime-Manga-Recommendation-Analytics",
     live:
       "https://hemanth-anime-manga-analytics-recommendation-system.streamlit.app/",
-    liveLabel: "Live Demo",
+    liveLabel: "Live",
     published: true,
   },
 
@@ -557,14 +557,14 @@ const PROJECTS = [
     featured: false,
     featuredOrder: null,
     featuredData: null,
-    projectOrder: 9,
+    projectOrder: 11,
     description:
       "End-to-end NLP pipeline that classifies text as hate speech or not, using custom preprocessing, TF-IDF vectorization and Logistic Regression. Served through a Streamlit app that returns the prediction with a confidence score and probability distribution.",
     github:
       "https://github.com/Hemanthsai456/NLP-Hate-Speech-Classifier",
     live:
       "https://hemanth-hate-speech-detection.streamlit.app/",
-    liveLabel: "Live Demo",
+    liveLabel: "Live",
     published: true,
   },
 
@@ -590,7 +590,7 @@ const PROJECTS = [
     featured: false,
     featuredOrder: null,
     featuredData: null,
-    projectOrder: 10,
+    projectOrder: 12,
     description:
       "Interactive Power BI dashboard for public transport operations, built on a synthetic dataset. It tracks revenue, profit, fuel efficiency and maintenance cost by bus type and route, with an executive overview, a route map and KPI tracking.",
     github:
@@ -622,7 +622,7 @@ const PROJECTS = [
     featured: false,
     featuredOrder: null,
     featuredData: null,
-    projectOrder: 11,
+    projectOrder: 13,
     description:
       "Personal portfolio built with plain HTML, CSS and JavaScript. Data-driven project pages are rendered from a single source file with a build script and automated checks, with responsive layouts, scroll-reveal animations and structured data for search engines.",
     github:
@@ -653,7 +653,7 @@ const PROJECTS = [
     featured: false,
     featuredOrder: null,
     featuredData: null,
-    projectOrder: 12,
+    projectOrder: 14,
     description:
       "Frontend for a study-platform concept built with a team for Smart India Hackathon 2025. Responsive interface for organizing learning and navigating study sections. The original backend's free-trial database has expired, so the repository holds the UI only.",
     github:
@@ -685,7 +685,7 @@ const PROJECTS = [
     featured: false,
     featuredOrder: null,
     featuredData: null,
-    projectOrder: 13,
+    projectOrder: 18,
     description:
       "Real-time ride-booking web app built with React, Node.js, Express and Socket.IO. Uses the Google Maps API for live driver tracking and ride management.",
     github:
@@ -716,7 +716,7 @@ const PROJECTS = [
     featured: false,
     featuredOrder: null,
     featuredData: null,
-    projectOrder: 7,
+    projectOrder: 9,
     description:
       "Privacy-first analytics service that gives GitHub profile READMEs honest visitor badges by counting GitHub Camo proxy requests. Built with FastAPI and PostgreSQL, using daily-rotating HMAC visitor keys, no stored IPs or User-Agent strings, 30-day retention and a rate limiter. Containerized with Docker with a Render deployment config. Currently in beta with a small group of users.",
     github:
@@ -748,11 +748,172 @@ const PROJECTS = [
     featured: false,
     featuredOrder: null,
     featuredData: null,
-    projectOrder: 14,
+    projectOrder: 19,
     description:
       "Touchless drawing app that turns a webcam into a mid-air canvas using OpenCV and MediaPipe hand tracking. Uses a pinch-to-draw gesture with hysteresis, a 1-Euro filter and Bézier smoothing for steady strokes, several input and background modes, and unit tests for the filter and gesture logic.",
     github:
       "https://github.com/Hemanthsai456/air-canvas",
+    live: null,
+    published: true,
+  },
+
+  // ── 15: GitVeda (Archive) ────────────────────────────────────
+  {
+    id: "gitveda",
+    title: "GitVeda - GitHub Profile Intelligence &amp; Recruiter Audit",
+    badges: [
+      { label: "Full Stack", color: "purple" },
+      { label: "AI &amp; Analytics", color: "blue" },
+    ],
+    techStack: [
+      "Next.js 15",
+      "TypeScript",
+      "Tailwind CSS",
+      "Supabase",
+      "GitHub GraphQL",
+      "Gemini AI"
+    ],
+    imageUrl: null,
+    imageStatus: "not_uploaded",
+    showImage: false,
+    featured: false,
+    featuredOrder: null,
+    featuredData: null,
+    projectOrder: 7,
+    description:
+      "Full-stack Next.js 15 platform that audits any public GitHub profile with a deterministic 1000-point Recruiter-Signal Index, domain-fair flagship repository ranking, an independent 0–100 repository health score, and optional Gemini AI recruiter summaries.",
+    github:
+      "https://github.com/Hemanthsai456/GitVeda",
+    live:
+      "https://gitveda.vercel.app",
+    liveLabel: "Live",
+    published: true,
+  },
+
+  // ── 16: MAI-Chat (Archive) ───────────────────────────────────
+  {
+    id: "mai-chat",
+    title: "MAI-Chat - CLI-Driven AI Execution &amp; Crawler Agent",
+    badges: [
+      { label: "AI Engineering", color: "purple" },
+      { label: "Security", color: "blue" },
+    ],
+    techStack: [
+      "Python",
+      "FastAPI",
+      "Pydantic",
+      "SQLite",
+      "Docker",
+      "NLP"
+    ],
+    imageUrl: null,
+    imageStatus: "not_uploaded",
+    showImage: false,
+    featured: false,
+    featuredOrder: null,
+    featuredData: null,
+    projectOrder: 8,
+    description:
+      "Security-first CLI-driven AI execution agent that turns natural-language prompts into validated execution plans, runs approved tools in isolated non-shell subprocesses, and delivers evidence-grounded website intelligence with IP-pinned anti-SSRF protection, RFC 9309 robots.txt compliance, and persistent SQLite WAL task history.",
+    github:
+      "https://github.com/Hemanthsai456/MAI-Chat",
+    live:
+      "https://mai-chat.onrender.com/",
+    liveLabel: "Live",
+    published: true,
+  },
+
+  // ── 17: Clinical-DSS (Archive) ───────────────────────────────
+  {
+    id: "clinical-dss",
+    title: "Clinical-DSS - Readmission Risk &amp; SBDH NLP System",
+    badges: [
+      { label: "Deep Learning &amp; NLP", color: "purple" },
+      { label: "Healthcare", color: "blue" },
+    ],
+    techStack: [
+      "Python",
+      "PyTorch",
+      "DistilRoBERTa",
+      "Scikit-Learn",
+      "Streamlit",
+      "NLP"
+    ],
+    imageUrl: null,
+    imageStatus: "not_uploaded",
+    showImage: false,
+    featured: false,
+    featuredOrder: null,
+    featuredData: null,
+    projectOrder: 15,
+    description:
+      "Research clinical decision support prototype combining 30-day hospital readmission risk stratification (calibrated logistic regression across 99,343 encounters, ECE = 0.0061) with a fine-tuned DistilRoBERTa transformer for 15-category Social &amp; Behavioral Determinants of Health (SBDH) span extraction (0.8414 relaxed F1 on reviewed test notes) in an offline Streamlit app.",
+    github:
+      "https://github.com/Hemanthsai456/Clinical-DSS",
+    live: null,
+    published: true,
+  },
+
+  // ── 18: MAI Daily Tracker (Archive, personal) ────────────────
+  {
+    id: "mai-daily-tracker",
+    title: "MAI Daily Tracker - Personal Gamified Quest Tracker",
+    badges: [
+      { label: "Full Stack", color: "purple" },
+      { label: "Personal Tool", color: "blue" },
+    ],
+    techStack: [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Express",
+      "Upstash Redis",
+      "Gemini AI"
+    ],
+    imageUrl: null,
+    imageStatus: "not_uploaded",
+    showImage: false,
+    featured: false,
+    featuredOrder: null,
+    featuredData: null,
+    projectOrder: 16,
+    description:
+      "Personal, single-user anime-RPG quest tracker built exclusively for my own daily workflow (private personal access only). Gamifies DSA, system design, and AI/ML study with XP, F-to-S rank progression, Upstash Redis cloud sync, live coding-profile scrapers, and an optional Gemini-powered Mai Sensei advisor.",
+    github:
+      "https://github.com/Hemanthsai456/mai-daily-tracker",
+    live:
+      "https://mai-daily-tracker.vercel.app",
+    liveLabel: "Live",
+    published: true,
+  },
+
+  // ── 19: Network Service Availability Prediction (Archive) ────
+  {
+    id: "network-service-availability-prediction",
+    title: "Network Service Availability Prediction",
+    badges: [
+      { label: "Machine Learning", color: "purple" },
+      { label: "Telecom Analytics", color: "blue" },
+    ],
+    techStack: [
+      "Python",
+      "Scikit-Learn",
+      "Pandas",
+      "NumPy",
+      "Matplotlib",
+      "Seaborn"
+    ],
+    imageUrl: null,
+    imageStatus: "not_uploaded",
+    showImage: false,
+    featured: false,
+    featuredOrder: null,
+    featuredData: null,
+    projectOrder: 17,
+    description:
+      "End-to-end ML pipeline for telecom KPI anomaly classification across 32,000 time-series traces (18 physical-layer KPIs at 10 Hz) under 3.86% class imbalance. Engineered 110 leakage-guarded features and trained a class-weighted Random Forest reaching F1 = 0.9577, 1.0000 precision, and zero false alarms on the held-out test set, led by RSRP, UL_SNR, and UL_BLER.",
+    github:
+      "https://github.com/Hemanthsai456/network-service-availability-prediction",
     live: null,
     published: true,
   },
